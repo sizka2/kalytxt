@@ -103,6 +103,6 @@ src/spine.js.
   absolute path and describe it.
 - Python and Inkscape are not installed; use Node for scripted edits.
 - Keep the shell in this folder; `npm run` fails anywhere else.
-- Do not commit unless asked (the repository has no commits yet).
+- Do not commit unless asked.
 - Another session may have edited files: re-read before changing something you last saw a
   while ago.
