@@ -12,6 +12,7 @@
 }
 
 * { box-sizing: border-box; }
+[hidden] { display: none !important; }
 
 html, body { height: 100%; margin: 0; }
 
@@ -29,7 +30,24 @@ body {
   padding: 8px 12px;
   border-bottom: 1px solid var(--line);
 }
-.brand { font-weight: 700; letter-spacing: 0.04em; margin-right: 8px; }
+.brand { font-weight: 700; letter-spacing: 0.04em; margin-right: 4px; }
+.tools { display: contents; }
+
+/* ---- Tabs ---- */
+.tabs {
+  display: flex;
+  gap: 2px;
+  padding: 2px;
+  margin-right: 8px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--chrome);
+}
+.tabs [role="tab"] { border-color: transparent; background: transparent; color: var(--muted); }
+.tabs [role="tab"][aria-selected="true"] { background: var(--paper); border-color: var(--line); color: var(--ink); font-weight: 600; }
+/* Toolbar controls and footers that belong to one view. */
+body[data-tab="lexicon"] [data-for="text"],
+body[data-tab="text"] [data-for="lexicon"] { display: none !important; }
 .spacer { flex: 1; }
 .toolbar label { display: flex; align-items: center; gap: 6px; color: var(--muted); }
 button, select {
@@ -42,6 +60,11 @@ button, select {
   cursor: pointer;
 }
 button:hover, select:hover { border-color: var(--muted); }
+button.primary { background: var(--ink); border-color: var(--ink); color: var(--paper); }
+button.primary:hover { background: #3a3631; }
+button.danger { color: var(--accent); }
+button.danger:hover { border-color: var(--accent); }
+button.link { padding: 0; border: 0; background: none; color: var(--accent); text-decoration: underline; font-size: inherit; }
 
 /* ---- Main area ---- */
 main {
@@ -111,6 +134,105 @@ kbd, code {
   border-radius: 4px;
   background: var(--paper);
 }
+
+/* ---- Lexicon ---- */
+main.lexicon {
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+  background: var(--paper);
+}
+.lexicon input, .lexicon textarea, .lexicon select {
+  font: inherit;
+  padding: 5px 8px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--paper);
+  color: var(--ink);
+}
+.lexicon input:focus, .lexicon textarea:focus { outline: 2px solid var(--select); border-color: var(--accent); }
+.lexicon label { display: flex; flex-direction: column; gap: 3px; font-size: 12px; color: var(--muted); flex: 1 1 180px; }
+.lexicon label.narrow { flex: 0 1 140px; }
+.lexicon label.wide { flex: 1 1 100%; }
+input[name="kalyt"] { font-family: ui-monospace, "Cascadia Mono", Consolas, monospace; }
+
+.lex-add {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 4px 16px;
+  padding: 14px 18px 10px;
+  border-bottom: 1px solid var(--line);
+  background: var(--chrome);
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.lex-add-preview {
+  grid-row: span 3;
+  min-width: 56px;
+  min-height: 64px;
+  max-height: 180px;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  border: 1px dashed var(--line);
+  border-radius: 8px;
+  background: var(--paper);
+}
+.lex-add-preview svg { display: block; }
+.lex-add-fields { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 8px; }
+.lex-add-hint { margin: 2px 0 0; font-size: 12px; color: var(--muted); }
+.lex-dup { color: var(--accent); }
+.lex-bulk { display: flex; flex-direction: column; gap: 6px; }
+.lex-bulk textarea { width: 100%; font: 13px/1.5 ui-monospace, "Cascadia Mono", Consolas, monospace; resize: vertical; }
+
+.lex-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 18px;
+  border-bottom: 1px solid var(--line);
+}
+.lex-bar input[type="search"] { flex: 0 1 300px; }
+.lex-count { color: var(--muted); font-size: 12px; margin-left: auto; }
+
+.lex-list { list-style: none; margin: 0; padding: 0; }
+.lex-entry {
+  display: flex;
+  gap: 16px;
+  padding: 10px 18px;
+  border-bottom: 1px solid var(--line);
+  cursor: pointer;
+  outline: none;
+}
+.lex-entry:hover, .lex-entry:focus-visible { background: #faf6ee; }
+.lex-entry:focus-visible { box-shadow: inset 3px 0 0 var(--accent); }
+.lex-entry.flash { animation: lex-flash 1.6s ease-out; }
+@keyframes lex-flash { from { background: var(--select); } }
+.lex-entry.editing { cursor: default; background: var(--chrome); }
+.lex-script { flex: 0 0 56px; display: flex; justify-content: center; align-items: flex-start; }
+.lex-script svg { display: block; }
+.lex-none { color: var(--line); font-size: 28px; font-weight: 700; padding-top: 4px; }
+.lex-body { flex: 1; min-width: 0; padding-top: 4px; }
+.lex-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px; }
+.lex-roman { font: 600 15px ui-monospace, "Cascadia Mono", Consolas, monospace; }
+.lex-pos { font-style: italic; color: var(--muted); }
+.lex-badge {
+  font-size: 11px;
+  padding: 0 6px;
+  border: 1px solid var(--accent);
+  border-radius: 9px;
+  color: var(--accent);
+}
+.lex-english { margin-top: 2px; font-size: 15px; }
+.lex-senses { margin: 2px 0 0; padding-left: 20px; font-size: 15px; }
+.lex-notes { margin: 4px 0 0; color: var(--muted); white-space: pre-wrap; }
+.lex-empty { padding: 32px 18px; color: var(--muted); text-align: center; }
+.lex-edit { flex: 1; display: flex; flex-wrap: wrap; gap: 8px; }
+.lex-edit textarea { resize: vertical; }
+.lex-edit-actions { flex: 1 1 100%; display: flex; gap: 8px; }
 
 /* ---- Status bar ---- */
 .status {

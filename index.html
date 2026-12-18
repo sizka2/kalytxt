@@ -9,18 +9,29 @@
 <body>
   <header class="toolbar">
     <span class="brand">kalytxt</span>
-    <button id="btn-new" type="button">New</button>
-    <button id="btn-open" type="button" title="Ctrl+O">Open…</button>
-    <button id="btn-save" type="button" title="Ctrl+S (Ctrl+Shift+S: save as)">Save</button>
-    <button id="btn-export" type="button">Export SVG</button>
+    <nav class="tabs" role="tablist" aria-label="Views">
+      <button type="button" role="tab" id="tab-text" data-tab="text" aria-controls="view-text">Text</button>
+      <button type="button" role="tab" id="tab-lexicon" data-tab="lexicon" aria-controls="view-lexicon">Lexicon</button>
+    </nav>
+    <span class="tools" data-for="text">
+      <button id="btn-new" type="button">New</button>
+      <button id="btn-open" type="button" title="Ctrl+O">Open…</button>
+      <button id="btn-save" type="button" title="Ctrl+S (Ctrl+Shift+S: save as)">Save</button>
+      <button id="btn-export" type="button">Export SVG</button>
+      <button id="btn-define" type="button" title="Add the selected word (or the word at the caret) to the lexicon">Add to lexicon</button>
+    </span>
+    <span class="tools" data-for="lexicon">
+      <button id="lex-import" type="button" title="Add entries from a lexicon file">Import…</button>
+      <button id="lex-export" type="button" title="Save the whole lexicon as a file">Export</button>
+    </span>
     <span class="spacer"></span>
-    <label>Size <input id="opt-size" type="range" min="24" max="96" step="2"></label>
+    <label data-for="text">Size <input id="opt-size" type="range" min="24" max="96" step="2"></label>
     <label><input id="opt-styled" type="checkbox"> Stylised</label>
-    <label><input id="opt-roman" type="checkbox"> Romanization</label>
+    <label data-for="text"><input id="opt-roman" type="checkbox"> Romanization</label>
     <input id="file-input" type="file" accept=".kalyt,.txt,text/plain" hidden>
   </header>
 
-  <main>
+  <main id="view-text" class="view" role="tabpanel" aria-labelledby="tab-text" data-view="text">
     <div class="workspace">
       <div id="page" class="page" role="textbox" aria-multiline="true" aria-label="Kalyt text"></div>
       <textarea id="roman" class="roman" spellcheck="false" autocapitalize="off" placeholder="Romanized text…" aria-label="Romanized text"></textarea>
@@ -39,7 +50,44 @@
     </aside>
   </main>
 
-  <footer id="status" class="status"></footer>
+  <main id="view-lexicon" class="view lexicon" role="tabpanel" aria-labelledby="tab-lexicon" data-view="lexicon" hidden>
+    <form id="lex-add" class="lex-add" autocomplete="off">
+      <div class="lex-add-preview" id="lex-add-preview" aria-hidden="true"></div>
+      <div class="lex-add-fields">
+        <label>Kalyt <input id="lex-kalyt" name="kalyt" spellcheck="false" autocapitalize="off" placeholder="romanization, e.g. kalita"></label>
+        <label>English <input id="lex-english" name="english" placeholder="translation; another sense"></label>
+        <label class="narrow">Part of speech <input id="lex-pos" name="pos" list="lex-pos-list" placeholder="noun"></label>
+        <button type="submit" class="primary">Add</button>
+      </div>
+      <p class="lex-add-hint" id="lex-add-hint">
+        <kbd>Enter</kbd> adds the entry; any field can be left empty and filled in later.
+        <button type="button" id="lex-bulk-toggle" class="link">Add many at once…</button>
+      </p>
+      <div id="lex-bulk" class="lex-bulk" hidden>
+        <textarea id="lex-bulk-text" rows="6" spellcheck="false" placeholder="One entry per line:&#10;kalita = house; home (noun)&#10;sunako = to sing&#10;moe"></textarea>
+        <div><button type="button" id="lex-bulk-add" class="primary">Add lines</button> <button type="button" id="lex-bulk-cancel">Cancel</button></div>
+      </div>
+      <datalist id="lex-pos-list"></datalist>
+    </form>
+    <div class="lex-bar">
+      <input id="lex-search" type="search" placeholder="Search Kalyt or English…" aria-label="Search the lexicon">
+      <select id="lex-filter" aria-label="Show">
+        <option value="all">All entries</option>
+        <option value="incomplete">Incomplete only</option>
+      </select>
+      <select id="lex-sort" aria-label="Sort by">
+        <option value="kalyt">Kalyt order</option>
+        <option value="english">English A–Z</option>
+        <option value="recent">Recently changed</option>
+      </select>
+      <span id="lex-count" class="lex-count"></span>
+    </div>
+    <ol id="lex-list" class="lex-list"></ol>
+    <input id="lex-file" type="file" accept=".json,application/json" hidden>
+  </main>
+
+  <footer id="status" class="status" data-for="text"></footer>
+  <footer id="lex-status" class="status" data-for="lexicon" aria-live="polite"></footer>
 
   <!-- Off-screen field that receives keyboard and IME input for the page. -->
   <textarea id="input" class="input-sink" autocapitalize="off" autocomplete="off" spellcheck="false" aria-label="Kalyt input"></textarea>
@@ -49,6 +97,10 @@
   <script src="src/script.js"></script>
   <script src="src/layout.js"></script>
   <script src="src/spine.js"></script>
+  <script src="src/render.js"></script>
+  <script src="src/lexicon-data.js"></script>
+  <script src="src/app.js"></script>
   <script src="src/editor.js"></script>
+  <script src="src/lexicon.js"></script>
 </body>
 </html>

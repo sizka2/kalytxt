@@ -93,6 +93,17 @@ the top and bottom; the spine tapers at both ends and swells where letters meet 
 ends it bluntly). Settings: `style` in letters/letters.json; code: tools/stylize.js and
 src/spine.js.
 
+## The wider project
+
+kalytxt may grow into a toolkit for the Kalyt conlang as a whole. The app is a set of tabbed
+views (src/app.js): **Text** (the editor) and **Lexicon** (a dictionary). New tools should be
+new views. Draw Kalyt with `KalytRender` (src/render.js), not a copy of the drawing code, and
+keep data logic in pure, tested modules (like src/lexicon-data.js).
+
+Lexicon entries: `{ id, kalyt, english, pos, notes, created, updated }`, where `kalyt` is the
+romanization. Any field may be empty (incomplete entries are allowed by design); only fully
+empty entries are refused. Stored in localStorage `kalytxt.lexicon`; exported and imported as JSON.
+
 ## Working on this project
 
 - After changing letters: `npm run letters`, then `npm run check`, then `npm test`.

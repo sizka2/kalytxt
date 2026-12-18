@@ -11,6 +11,7 @@
 
   const S = window.KalytScript;
   const L = window.KalytLayout;
+  const R = window.KalytRender;
 
   const DOC_KEY = 'kalytxt.document';
   const SETTINGS_KEY = 'kalytxt.settings';
@@ -99,121 +100,16 @@
 
   const glyphPrefix = () => (state.settings.styled ? 'ks-' : 'kg-');
 
-  // A word's spine: a plain line, or (stylised) a tapered outline that swells
-  // where the word's letters meet it.
-  function spineMarkup(sp, width) {
-    const { em, colW } = state.geo;
-    const cx = colX(sp.col, width) + colW / 2;
-    if (!state.settings.styled) {
-      return `<line x1="${cx}" y1="${toPx(sp.y0)}" x2="${cx}" y2="${toPx(sp.y1)}" stroke="currentColor" stroke-width="${(em * 0.06).toFixed(2)}" stroke-linecap="butt"/>`;
-    }
-    const st = S.STYLE.spine, k = em / 100;
-    const contacts = [];
-    for (const it of state.lay.items) {
-      const g = state.tokens[it.token].glyph;
-      if (!g || it.col !== sp.col || it.y < sp.y0 - 1e-6 || it.y > sp.y1 + 1e-6) continue;
-      for (const c of g.spineContacts) contacts.push(toPx(it.y) + (c - g.box[1]) * k);
-    }
-    if (sp.cut) contacts.push(toPx(sp.y1));
-    if (sp.joined) contacts.push(toPx(sp.y0));
-    const d = window.KalytSpine.spineOutline(cx, toPx(sp.y0), toPx(sp.y1), {
-      width: st.width * k, taper: st.taper * k, joint: st.joint, jointRadius: st.jointRadius * k, contacts, bluntStart: !!sp.joined, bluntEnd: !!sp.cut,
-    });
-    return `<path d="${d}" fill="currentColor"/>`;
-  }
-
-  // A closed outline as a filled ring, its width set per edge like the loop
-  // of "o": thin where the edge runs across, thick where it runs up and down.
-  function ringPath(pts, st, k) {
-    const n = pts.length;
-    const c = pts.reduce((a, p) => [a[0] + p[0] / n, a[1] + p[1] / n], [0, 0]);
-    const edges = pts.map((p, i) => {
-      const q = pts[(i + 1) % n], len = Math.hypot(q[0] - p[0], q[1] - p[1]);
-      const ux = (q[0] - p[0]) / len, uy = (q[1] - p[1]) / len;
-      let nx = uy, ny = -ux; // flipped below if it points inward
-      if (nx * ((p[0] + q[0]) / 2 - c[0]) + ny * ((p[1] + q[1]) / 2 - c[1]) < 0) { nx = -nx; ny = -ny; }
-      return { p, ux, uy, nx, ny, w: st.width * k * (st.ringThin + (st.ringThick - st.ringThin) * Math.abs(uy)) };
-    });
-    // Corner i: where edge i-1 and edge i, each moved out (side +1) or in (-1) by half its width, meet.
-    const corner = (i, side) => {
-      const a = edges[(i + n - 1) % n], b = edges[i];
-      const p1 = [a.p[0] + (a.nx * a.w * side) / 2, a.p[1] + (a.ny * a.w * side) / 2];
-      const p2 = [b.p[0] + (b.nx * b.w * side) / 2, b.p[1] + (b.ny * b.w * side) / 2];
-      const s = ((p2[0] - p1[0]) * b.uy - (p2[1] - p1[1]) * b.ux) / (a.ux * b.uy - a.uy * b.ux);
-      return [p1[0] + a.ux * s, p1[1] + a.uy * s].map((v) => Math.round(v * 100) / 100).join(' ');
-    };
-    const loop = (side) => 'M' + edges.map((_, i) => corner(i, side)).join(' L') + ' Z';
-    return loop(1) + ' ' + loop(-1);
-  }
-
-  // A punctuation mark (see KalytScript.PUNCTUATION and KalytLayout.markShape),
-  // centred on the column. Stylised, outlines are drawn by ringPath and lines
-  // taper like letter lines, swelling where a spine meets them.
-  function punctMarkup(it, cx, mark) {
-    const { em } = state.geo;
-    const shape = L.markShape(mark);
-    const top = toPx(it.y + L.METRICS.punct / 2);
-    const P = ([x, y]) => [cx + x * em, top + y * em];
-    const sw = (S.STROKE_WIDTH * em) / 100;
-    const out = [];
-    if (!state.settings.styled) {
-      for (const poly of shape.polys) out.push(`<polygon points="${poly.map(P).join(' ')}" fill="none" stroke="currentColor" stroke-width="${sw}" stroke-linejoin="round"/>`);
-      for (const [x1, y1, x2, y2] of shape.lines) {
-        const [a, b] = P([x1, y1]), [c, d] = P([x2, y2]);
-        out.push(`<line x1="${a}" y1="${b}" x2="${c}" y2="${d}" stroke="currentColor" stroke-width="${sw}" stroke-linecap="round"/>`);
-      }
-      return out.join('');
-    }
-    const st = S.STYLE, k = em / 100;
-    for (const poly of shape.polys) out.push(`<path d="${ringPath(poly.map(P), st, k)}" fill="currentColor" fill-rule="evenodd"/>`);
-    for (const [x1, y1, x2, y2] of shape.lines) {
-      const yc = top + ((y1 + y2) / 2) * em, half = (Math.hypot(x2 - x1, y2 - y1) * em) / 2;
-      const touches = state.lay.spines.some((sp) => sp.col === it.col &&
-        ((sp.cut && Math.abs(toPx(sp.y1) - yc) < 0.5) || (sp.joined && Math.abs(toPx(sp.y0) - yc) < 0.5))) ||
-        // or another line crosses it there (the cross of "?")
-        shape.lines.some((o) => o[0] !== x1 && Math.abs((o[1] + o[3]) / 2 - (y1 + y2) / 2) < 1e-9 && Math.abs(o[0] + o[2]) < 1e-9);
-      // Drawn as a spine outline running along x, mirrored across the diagonal, then tilted.
-      const d = window.KalytSpine.spineOutline(yc, cx - half, cx + half, {
-        width: st.width * k, taper: st.taper * k, joint: st.joint, jointRadius: st.jointRadius * k, contacts: touches ? [cx] : [],
-      });
-      const angle = (Math.atan2(y1 - y2, x2 - x1) * 180) / Math.PI;
-      out.push(`<path d="${d}" transform="rotate(${-angle} ${cx} ${yc}) matrix(0 1 1 0 0 0)" fill="currentColor"/>`);
-    }
-    return out.join('');
-  }
-
+  // The editor's text as SVG elements (see KalytRender.markup).
   function contentMarkup(width, range) {
-    const { em, colW } = state.geo;
-    const out = [];
-    const [s0, s1] = range || [0, 0];
-    if (s0 !== s1) {
-      for (const it of state.lay.items) {
-        const t = state.tokens[it.token];
-        if (t.start >= s0 && t.end <= s1) {
-          out.push(`<rect class="sel" x="${colX(it.col, width)}" y="${toPx(it.y) - em * 0.06}" width="${colW}" height="${it.h * em + em * 0.12}"/>`);
-        }
-      }
-    }
-    for (const sp of state.lay.spines) out.push(spineMarkup(sp, width));
-    for (const it of state.lay.items) {
-      const t = state.tokens[it.token];
-      const cx = colX(it.col, width) + colW / 2;
-      const y = toPx(it.y);
-      const h = it.h * em;
-      if (t.glyph) {
-        const [bx, , bw] = t.glyph.box;
-        out.push(`<use href="#${glyphPrefix()}${t.glyph.id}" x="${cx + ((bx - 50) * em) / 100}" y="${y}" width="${(bw * em) / 100}" height="${h}"/>`);
-      } else if (t.type === 'punct') {
-        out.push(punctMarkup(it, cx, t.mark));
-      } else if (t.type === 'digit' || t.type === 'text') {
-        // Numerals, capital letters and anything else Kalyt has no sign for: upright, as typed.
-        out.push(`<text x="${cx}" y="${y + h / 2}" font-size="${h}" fill="currentColor" text-anchor="middle" dominant-baseline="central" font-family="Segoe UI, Helvetica, Arial, sans-serif">${escapeXml(state.text.slice(t.start, t.end))}</text>`);
-      }
-    }
-    return out.join('');
+    const { em, colW, pad } = state.geo;
+    return R.markup({ text: state.text, tokens: state.tokens, lay: state.lay, em, colW, pad, width, styled: state.settings.styled }, range);
   }
+
+  const visible = () => page.offsetParent !== null;
 
   function render() {
+    if (!visible()) return; // another tab is open; drawn again when shown
     relayout();
     const { em, colW, width, height } = state.geo;
     const slot = slots()[slotIndex(state.caret)];
@@ -387,7 +283,7 @@
 
   // ---- Input events ------------------------------------------------------------
 
-  function focusEditor() { input.focus({ preventScroll: true }); }
+  function focusEditor() { if (visible()) input.focus({ preventScroll: true }); }
 
   input.addEventListener('focus', () => page.classList.add('focused'));
   input.addEventListener('blur', () => page.classList.remove('focused'));
@@ -526,6 +422,21 @@
     ]);
   }
 
+  // The selected text, or else the word the caret is in or next to, without
+  // punctuation at its ends: what "Add to lexicon" defines.
+  function wordAtCaret() {
+    const [a, b] = selRange();
+    let s0 = a, s1 = b;
+    if (a === b) {
+      while (s0 > 0 && !/\s/.test(state.text[s0 - 1])) s0--;
+      while (s1 < state.text.length && !/\s/.test(state.text[s1])) s1++;
+    }
+    const edge = (ch) => /\s/.test(ch) || ch in S.PUNCTUATION;
+    while (s0 < s1 && edge(state.text[s0])) s0++;
+    while (s1 > s0 && edge(state.text[s1 - 1])) s1--;
+    return state.text.slice(s0, s1);
+  }
+
   // ---- Files -------------------------------------------------------------------
 
   function download(name, data, type) {
@@ -629,6 +540,7 @@
     localStorage.setItem(SETTINGS_KEY, JSON.stringify(state.settings));
     document.body.classList.toggle('hide-roman', !state.settings.showRoman);
     render();
+    window.dispatchEvent(new CustomEvent('kalytxt:settings', { detail: { ...state.settings } }));
   }
 
   const size = $('opt-size');
@@ -645,6 +557,15 @@
   $('btn-open').addEventListener('click', openFile);
   $('btn-save').addEventListener('click', () => save(false));
   $('btn-export').addEventListener('click', exportSvg);
+  $('btn-define').addEventListener('click', () => {
+    window.dispatchEvent(new CustomEvent('kalytxt:define', { detail: { kalyt: wordAtCaret() } }));
+  });
+  window.addEventListener('kalytxt:tab', (e) => {
+    if (e.detail.tab !== 'text') return;
+    render();
+    syncRoman(true);
+    focusEditor();
+  });
   window.addEventListener('resize', render);
 
   // ---- Start -------------------------------------------------------------------

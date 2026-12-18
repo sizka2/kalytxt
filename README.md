@@ -75,6 +75,27 @@ npm run check     # check vowels clear each consonant; suggests hangs
 The romanization panel under the page shows the same text in Latin letters and can be edited too.
 The current document is also kept in the browser's local storage between visits.
 
+## The lexicon
+
+The **Lexicon** tab is a dictionary of Kalyt words with their English translations. Each entry
+shows the word in the script beside its romanization, part of speech, translation(s) and notes.
+
+- **Adding** is quick: type the romanization (the script appears as you type), <kbd>Tab</kbd>, the
+  English, <kbd>Enter</kbd>. Separate senses with `;` (`house; home`).
+- **Any field can be left empty.** Entries missing the Kalyt word or the English are marked
+  *incomplete*; choose **Incomplete only** to list them and fill them in later.
+- **Add many at once…** takes one entry per line: `kalita = house; home (noun)`, just `moe`, or
+  `= water`. Two columns pasted from a spreadsheet work too.
+- **Add to lexicon** in the Text tab starts an entry from the selected word (or the word at the caret).
+- Click an entry to edit it (<kbd>Enter</kbd> or <kbd>Ctrl</kbd>+<kbd>Enter</kbd> saves,
+  <kbd>Esc</kbd> cancels). Deleting can be undone from the status bar.
+- Search matches either language. **Kalyt order** sorts by the letters in palette order
+  (k g t d … then the vowels).
+
+The lexicon is kept in the browser's local storage. **Export** saves it as a JSON file
+(`kalyt-lexicon.json`). **Import** merges a file in: new entries are added, and an entry already present
+is replaced only if the file's copy is newer. Export now and then to keep a backup.
+
 ## Files
 
 `.kalyt` files are plain UTF-8 romanized text, one column-break per line, so they are readable
@@ -83,7 +104,7 @@ and diffable anywhere. **Export SVG** writes the rendered script as a standalone
 ## Project layout
 
 ```
-index.html        page shell
+index.html        page shell: tabs, the text view, the lexicon view
 letters/          one SVG file per letter, templates, letters.json (see letters/README.md)
 tools/            build-letters.js: turns letters/ into src/letters.js;
                   stylize.js: the stylised (tapered) outlines, used by the build;
@@ -92,7 +113,11 @@ src/spine.js      the stylised spine outline
 src/letters.js    GENERATED letter shapes - don't edit
 src/script.js     tokenizer: romanization -> letters
 src/layout.js     places signs, spines and numerals into columns (pure; tested)
-src/editor.js     caret, input, selection, undo, files, rendering
+src/render.js     draws laid-out text as SVG (editor, export, lexicon words)
+src/app.js        tabs: switches views, keeps the open one in the URL (#lexicon)
+src/editor.js     the text view: caret, input, selection, undo, files
+src/lexicon-data.js  lexicon entries: adding, search, Kalyt order, files (pure; tested)
+src/lexicon.js    the lexicon view
 src/styles.css
 tests/            node:test unit tests
 ```
@@ -101,7 +126,7 @@ tests/            node:test unit tests
 
 Each letter is an SVG file in `letters/`, drawn on a template with the spine marked, then built
 into the editor with `npm run letters`. See [letters/README.md](letters/README.md) for how to draw
-them in Inkscape. The letters: the consonants **b**, **d**, **f**, **g**, **h**, **j**, **k**, **l** (also typed **r**), **m**, **n**, **ng**, **p**, **s**, **sh**, **t**, **ts**, **z** and the vowels **a**, **e**, **i**, **o**, **u** plus the diphthongs **ae**, **ei**, **oi** (type `a'e`, `e'i`, `o'i` for two separate vowels).
+them in Inkscape. The letters: the consonants **b**, **d**, **f**, **g**, **h**, **j**, **k**, **l** (also typed **r**), **m**, **n**, **ng**, **p**, **s**, **sh**, **t**, **ts**, **tsh**, **v**, **w**, **y**, **z** and the vowels **a**, **e**, **i**, **o**, **u** plus the diphthongs **ae**, **ei**, **oi** (type `a'e`, `e'i`, `o'i` for two separate vowels).
 
 Spacing (consonant→vowel gap, gap between other signs, length of `-`, spine overhang,
 word gap) lives in `METRICS` at the top of `src/layout.js`.
