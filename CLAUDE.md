@@ -103,6 +103,34 @@ keep data logic in pure, tested modules (like src/lexicon-data.js).
 Lexicon entries: `{ id, kalyt, english, pos, notes, created, updated }`, where `kalyt` is the
 romanization. Any field may be empty (incomplete entries are allowed by design); only fully
 empty entries are refused. Stored in localStorage `kalytxt.lexicon`; exported and imported as JSON.
+The user plans to replace visitor editing with one read-only published lexicon
+(language/lexicon.json); don't deepen per-visitor editing or sharing without asking.
+
+## The language (language/)
+
+The user also develops Kalyt itself here, with Claude's help. **The user is the language's
+designer: Claude proposes, the user decides.**
+
+- **Never invent facts about Kalyt.** Don't present a word, meaning, sound value or grammar rule
+  as Kalyt unless the user gave or approved it. When asked for ideas, label them as proposals
+  (offer a few options, with reasons), and record only what the user accepts. The editor's sample
+  text ("kalita ne sunako", …) is not real Kalyt.
+- **Files are the record:** language/lexicon.json (the dictionary; it will be published read-only),
+  phonology.md, grammar.md, decisions.md (a dated log of decisions and their reasons). Read the
+  relevant files before proposing anything, and keep proposals consistent with them. If a request
+  contradicts something recorded, point it out instead of silently overwriting it.
+- **Change the lexicon with the tool, not by hand:** `npm run lexicon -- add "word = english; sense (pos)"`
+  (also `find`, `list`, `incomplete`, `check`, `import <file>`). It fills in ids and times and keeps
+  the file sorted. Run `npm run lexicon -- check` (or `npm test`) after changes. Before adding a
+  word, `find` it, and its English, to catch duplicates and near-synonyms.
+- Words are written in the editor's romanization: lower case only, `'` to split letters that
+  would merge, `-` for a long vowel, r = l. Incomplete entries (no English yet, or English waiting
+  for a word) are fine.
+- When the user settles something about the language, record it in the matching file, and add a
+  dated line to decisions.md if it is a decision worth its reason.
+- To show how a word looks in the script, render it (`KalytRender.word` in a page, screenshot
+  with headless Edge as below).
+- The repository is public: everything committed here is visible.
 
 ## Working on this project
 

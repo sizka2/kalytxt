@@ -96,6 +96,9 @@ The lexicon is kept in the browser's local storage. **Export** saves it as a JSO
 (`kalyt-lexicon.json`). **Import** merges a file in: new entries are added, and an entry already present
 is replaced only if the file's copy is newer. Export now and then to keep a backup.
 
+The language itself (the published lexicon, phonology and grammar notes) lives in
+[language/](language/README.md); `npm run lexicon` manages `language/lexicon.json` from the command line.
+
 ## Files
 
 `.kalyt` files are plain UTF-8 romanized text, one column-break per line, so they are readable
@@ -119,6 +122,8 @@ src/editor.js     the text view: caret, input, selection, undo, files
 src/lexicon-data.js  lexicon entries: adding, search, Kalyt order, files (pure; tested)
 src/lexicon.js    the lexicon view
 src/styles.css
+language/         the Kalyt language: lexicon.json, phonology, grammar, decisions (see language/README.md)
+tools/lexicon.js  command line tool for language/lexicon.json (npm run lexicon)
 tests/            node:test unit tests
 ```
 

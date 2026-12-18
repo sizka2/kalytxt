@@ -6,6 +6,7 @@
   "scripts": {
     "letters": "node tools/build-letters.js",
     "test": "node --test tests/",
-    "check": "node tools/check-letters.js"
+    "check": "node tools/check-letters.js",
+    "lexicon": "node tools/lexicon.js"
   }
 }
