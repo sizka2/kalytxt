@@ -1,0 +1,106 @@
+{
+  "strokeWidth": 7,
+  "style": {
+    "width": 7,
+    "taper": 24,
+    "joint": 1.3,
+    "jointRadius": 12,
+    "ringThin": 0.45,
+    "ringThick": 1.1,
+    "cornerAngle": 30,
+    "spine": {
+      "width": 6,
+      "taper": 36,
+      "joint": 1.3,
+      "jointRadius": 14
+    }
+  },
+  "order": {
+    "consonants": [
+      "k",
+      "g",
+      "t",
+      "d",
+      "p",
+      "b",
+      "f",
+      "v",
+      "m",
+      "n",
+      "ng",
+      "s",
+      "sh",
+      "ts",
+      "tsh",
+      "l",
+      "h",
+      "j",
+      "w",
+      "y",
+      "z"
+    ],
+    "vowels": [
+      "a",
+      "e",
+      "i",
+      "o",
+      "u",
+      "ae",
+      "ei",
+      "oi"
+    ]
+  },
+  "settings": {
+    "o": {
+      "raise": 0.15
+    },
+    "s": {
+      "hang": 0.3
+    },
+    "p": {
+      "hang": 0.1
+    },
+    "k": {
+      "hang": 0.27
+    },
+    "z": {
+      "noRaise": true
+    },
+    "sh": {
+      "hang": 0.14
+    },
+    "n": {
+      "noRaise": true
+    },
+    "m": {
+      "noRaise": true
+    },
+    "b": {
+      "hang": 0.1,
+      "noRaise": true
+    },
+    "f": {
+      "hang": 0.09,
+      "noRaise": true
+    },
+    "g": {
+      "hang": 0.06,
+      "noRaise": true
+    },
+    "h": {
+      "hang": 0.08
+    },
+    "oi": {
+      "raise": 0.15
+    },
+    "tsh": {
+      "noRaise": true
+    },
+    "v": {
+      "hang": 0.09
+    }
+  },
+  "aliases": {
+    "r": "l"
+  }
+}

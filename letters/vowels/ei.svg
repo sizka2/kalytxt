@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Kalyt letter "ei": two "i" dashes (about 55 degrees) through the spine, closely packed. -->
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+     xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+     width="100" height="60" viewBox="0 0 100 60">
+  <sodipodi:namedview pagecolor="#ffffff" bordercolor="#999999" showguides="true" inkscape:current-layer="letter">
+    <sodipodi:guide position="50,0" orientation="1,0" inkscape:label="spine" inkscape:color="#3a7bd5"/>
+  </sodipodi:namedview>
+  <g id="guide" inkscape:groupmode="layer" inkscape:label="guide (not exported)" sodipodi:insensitive="true" opacity="0.3">
+    <line x1="50" y1="-20" x2="50" y2="56" stroke="#3a7bd5" stroke-width="6"/>
+  </g>
+  <g id="letter" inkscape:groupmode="layer" inkscape:label="letter">
+    <path d="M38.5 36.4 L61.5 3.6 M38.5 56.4 L61.5 23.6" fill="none" stroke="#000000" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

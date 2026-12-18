@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Template for a consonant, 100 x 80. Draw in the "letter" layer with stroke only (no fill). The blue line is the spine. Save as <romanization>.svg in letters/consonants/. -->
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+     xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+     width="100" height="80" viewBox="0 0 100 80">
+  <sodipodi:namedview pagecolor="#ffffff" bordercolor="#999999" showguides="true" inkscape:current-layer="letter">
+    <sodipodi:guide position="50,0" orientation="1,0" inkscape:label="spine" inkscape:color="#3a7bd5"/>
+  </sodipodi:namedview>
+  <g id="guide" inkscape:groupmode="layer" inkscape:label="guide (not exported)" sodipodi:insensitive="true" opacity="0.3">
+    <line x1="50" y1="-20" x2="50" y2="100" stroke="#3a7bd5" stroke-width="6"/>
+  </g>
+  <g id="letter" inkscape:groupmode="layer" inkscape:label="letter">
+  </g>
+</svg>

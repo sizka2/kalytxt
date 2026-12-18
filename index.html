@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>kalytxt</title>
+  <link rel="stylesheet" href="src/styles.css">
+</head>
+<body>
+  <header class="toolbar">
+    <span class="brand">kalytxt</span>
+    <button id="btn-new" type="button">New</button>
+    <button id="btn-open" type="button" title="Ctrl+O">Open…</button>
+    <button id="btn-save" type="button" title="Ctrl+S (Ctrl+Shift+S: save as)">Save</button>
+    <button id="btn-export" type="button">Export SVG</button>
+    <span class="spacer"></span>
+    <label>Size <input id="opt-size" type="range" min="24" max="96" step="2"></label>
+    <label><input id="opt-styled" type="checkbox"> Stylised</label>
+    <label><input id="opt-roman" type="checkbox"> Romanization</label>
+    <input id="file-input" type="file" accept=".kalyt,.txt,text/plain" hidden>
+  </header>
+
+  <main>
+    <div class="workspace">
+      <div id="page" class="page" role="textbox" aria-multiline="true" aria-label="Kalyt text"></div>
+      <textarea id="roman" class="roman" spellcheck="false" autocapitalize="off" placeholder="Romanized text…" aria-label="Romanized text"></textarea>
+    </div>
+    <aside class="sidebar">
+      <h2>Glyphs</h2>
+      <div id="palette"></div>
+      <p class="hint">
+        Type romanization straight into the page. <kbd>-</kbd> extends the spine;
+        <kbd>'</kbd> splits letters that would otherwise merge (<code>s'h</code> vs <code>sh</code>);
+        digits, capital letters and other characters are written as typed, without a spine. Punctuation (<kbd>.</kbd> <kbd>,</kbd> <kbd>!</kbd> <kbd>?</kbd> <kbd>"</kbd>)
+        ends the spine; a letter right after <kbd>"</kbd> hangs from it.<br>
+        <kbd>↑</kbd><kbd>↓</kbd> move within a column, <kbd>←</kbd><kbd>→</kbd> move between columns,
+        <kbd>Home</kbd>/<kbd>End</kbd> jump to the column's ends.
+      </p>
+    </aside>
+  </main>
+
+  <footer id="status" class="status"></footer>
+
+  <!-- Off-screen field that receives keyboard and IME input for the page. -->
+  <textarea id="input" class="input-sink" autocapitalize="off" autocomplete="off" spellcheck="false" aria-label="Kalyt input"></textarea>
+  <svg id="glyph-defs" width="0" height="0" aria-hidden="true" style="position:absolute"></svg>
+
+  <script src="src/letters.js"></script>
+  <script src="src/script.js"></script>
+  <script src="src/layout.js"></script>
+  <script src="src/spine.js"></script>
+  <script src="src/editor.js"></script>
+</body>
+</html>

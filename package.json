@@ -1,0 +1,11 @@
+{
+  "name": "kalytxt",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A text editor for the Kalyt vertical script",
+  "scripts": {
+    "letters": "node tools/build-letters.js",
+    "test": "node --test tests/",
+    "check": "node tools/check-letters.js"
+  }
+}
