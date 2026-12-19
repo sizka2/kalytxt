@@ -20,7 +20,10 @@ most common form of Kalyt, which is a subset of all its forms.
 ## What each language gave
 
 - **Kumita** gave most of Kalyt's grammar.
-- **Nadeul** gave mostly vocabulary.
+- **Nadeul** gave mostly vocabulary, but mainly the more complex loanwords: **most common words
+  come from Kumita**.
+- Kumita uses a writing system similar to a syllabary (like Japanese), so Kalyt words that
+  come from Kumita generally **end in vowels**.
 
 Source words in Kumita or Nadeul are not recorded, and Claude does not make them up.
 

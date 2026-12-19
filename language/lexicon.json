@@ -1,5 +1,402 @@
 {
   "format": "kalytxt-lexicon",
   "version": 1,
-  "entries": []
+  "entries": [
+    {
+      "id": "mxuxcj77-4-86r1t",
+      "kalyt": "ka",
+      "english": "question marker",
+      "pos": "particle",
+      "notes": "Ends the sentence.",
+      "created": 1797715424563,
+      "updated": 1797717443745
+    },
+    {
+      "id": "mxuz4qo8-g-n419a",
+      "kalyt": "ken",
+      "english": "to see",
+      "pos": "verb",
+      "notes": "",
+      "created": 1797718420232,
+      "updated": 1797718420232
+    },
+    {
+      "id": "mxuz4qo8-k-5l2c8",
+      "kalyt": "kiyuna",
+      "english": "small",
+      "pos": "adjective",
+      "notes": "",
+      "created": 1797718420232,
+      "updated": 1797718420232
+    },
+    {
+      "id": "mxuz4qo8-f-o1z7r",
+      "kalyt": "kome",
+      "english": "to come",
+      "pos": "verb",
+      "notes": "",
+      "created": 1797718420232,
+      "updated": 1797718420232
+    },
+    {
+      "id": "mxuz4qo8-j-yozuk",
+      "kalyt": "kowona",
+      "english": "big",
+      "pos": "adjective",
+      "notes": "",
+      "created": 1797718420232,
+      "updated": 1797718420232
+    },
+    {
+      "id": "mxuxs5dr-4-ra3v2",
+      "kalyt": "ge",
+      "english": "face; to face",
+      "pos": "noun; verb",
+      "notes": "",
+      "created": 1797716153151,
+      "updated": 1797716532295
+    },
+    {
+      "id": "mxuxs5dr-7-yz4vm",
+      "kalyt": "ge sixa",
+      "english": "you (polite)",
+      "pos": "pronoun",
+      "notes": "",
+      "created": 1797716153151,
+      "updated": 1797716153151
+    },
+    {
+      "id": "mxuxs5dr-8-qhemh",
+      "kalyt": "gesixa",
+      "english": "you (polite; ge sixa written as one word)",
+      "pos": "pronoun",
+      "notes": "",
+      "created": 1797716153151,
+      "updated": 1797716153151
+    },
+    {
+      "id": "mxuy7k62-4-7w1ep",
+      "kalyt": "geshi",
+      "english": "you (plain)",
+      "pos": "pronoun",
+      "notes": "Same word as geji (sh and j are interchangeable here). The most common plain \"you\"; dialects have others.",
+      "created": 1797716872154,
+      "updated": 1797716872299
+    },
+    {
+      "id": "mxuy7k62-5-x7jcz",
+      "kalyt": "geji",
+      "english": "you (plain)",
+      "pos": "pronoun",
+      "notes": "Same word as geshi (sh and j are interchangeable here). The most common plain \"you\"; dialects have others.",
+      "created": 1797716872154,
+      "updated": 1797716872299
+    },
+    {
+      "id": "mxuy7k62-6-cnvm8",
+      "kalyt": "tashi",
+      "english": "he; she (plain; third person, no gender distinction)",
+      "pos": "pronoun",
+      "notes": "Same word as taji (sh and j are interchangeable here). The most common plain third person; dialects have others.",
+      "created": 1797716872154,
+      "updated": 1797716872299
+    },
+    {
+      "id": "mxuxs5dr-9-ie1n2",
+      "kalyt": "tashixa",
+      "english": "he; she (polite; third person, no gender distinction)",
+      "pos": "pronoun",
+      "notes": "From tax \"that\" + sixa.",
+      "created": 1797716153151,
+      "updated": 1797716532295
+    },
+    {
+      "id": "mxuy0bl2-1-i8pzg",
+      "kalyt": "tax",
+      "english": "that (not the most common word for \"that\")",
+      "pos": "determiner",
+      "notes": "",
+      "created": 1797716534438,
+      "updated": 1797716534438
+    },
+    {
+      "id": "mxuy7k62-7-61adg",
+      "kalyt": "taji",
+      "english": "he; she (plain; third person, no gender distinction)",
+      "pos": "pronoun",
+      "notes": "Same word as tashi (sh and j are interchangeable here). The most common plain third person; dialects have others.",
+      "created": 1797716872154,
+      "updated": 1797716872299
+    },
+    {
+      "id": "mxuz4qo8-7-8m2pv",
+      "kalyt": "toi",
+      "english": "day",
+      "pos": "noun",
+      "notes": "",
+      "created": 1797718420232,
+      "updated": 1797718420232
+    },
+    {
+      "id": "mxuz4qo8-2-k6gpc",
+      "kalyt": "bami",
+      "english": "fire",
+      "pos": "noun",
+      "notes": "",
+      "created": 1797718420232,
+      "updated": 1797718420232
+    },
+    {
+      "id": "mxuz4qo8-c-64e9e",
+      "kalyt": "mashi",
+      "english": "to drink",
+      "pos": "verb",
+      "notes": "Same word as maji (sh and j are interchangeable here).",
+      "created": 1797718420232,
+      "updated": 1797718420346
+    },
+    {
+      "id": "mxuz4qo8-d-43sj3",
+      "kalyt": "maji",
+      "english": "to drink",
+      "pos": "verb",
+      "notes": "Same word as mashi (sh and j are interchangeable here).",
+      "created": 1797718420232,
+      "updated": 1797718420346
+    },
+    {
+      "id": "mxuz4qo8-b-siljp",
+      "kalyt": "mego",
+      "english": "to eat",
+      "pos": "verb",
+      "notes": "",
+      "created": 1797718420232,
+      "updated": 1797718420232
+    },
+    {
+      "id": "mxuz4qo8-4-04p6x",
+      "kalyt": "mone",
+      "english": "moon",
+      "pos": "noun",
+      "notes": "",
+      "created": 1797718420232,
+      "updated": 1797718420232
+    },
+    {
+      "id": "mxuxcj77-2-frada",
+      "kalyt": "sa",
+      "english": "did; completed-action marker",
+      "pos": "particle",
+      "notes": "Goes after the verb (like Chinese 了).",
+      "created": 1797715424563,
+      "updated": 1797717443745
+    },
+    {
+      "id": "mxuxcj77-1-n7ig2",
+      "kalyt": "sele",
+      "english": "will; future marker",
+      "pos": "particle",
+      "notes": "Goes before the verb (like Chinese 会).",
+      "created": 1797715424563,
+      "updated": 1797717443745
+    },
+    {
+      "id": "mxuz4qo8-5-92dtn",
+      "kalyt": "selemi",
+      "english": "person (in general)",
+      "pos": "noun",
+      "notes": "Person in general; compare sixa, person as an element in a conversation.",
+      "created": 1797718420232,
+      "updated": 1797718420346
+    },
+    {
+      "id": "mxuxs5dr-2-vgdzc",
+      "kalyt": "siha",
+      "english": "person (as an element in a conversation, a proto-pronoun); it (occasional)",
+      "pos": "pronoun",
+      "notes": "Same word as sixa; both forms are equally common. shixa is a semi-frequent alternative.",
+      "created": 1797716153151,
+      "updated": 1797716872299
+    },
+    {
+      "id": "mxuxs5dr-1-jnmtd",
+      "kalyt": "sixa",
+      "english": "person (as an element in a conversation, a proto-pronoun); it (occasional)",
+      "pos": "pronoun",
+      "notes": "Same word as siha; both forms are equally common. shixa is a semi-frequent alternative.",
+      "created": 1797716153151,
+      "updated": 1797716872299
+    },
+    {
+      "id": "mxuz4qo8-3-z2lje",
+      "kalyt": "sole",
+      "english": "sun",
+      "pos": "noun",
+      "notes": "",
+      "created": 1797718420232,
+      "updated": 1797718420232
+    },
+    {
+      "id": "mxuy7k62-1-19mc9",
+      "kalyt": "shixa",
+      "english": "person (as an element in a conversation, a proto-pronoun); it (occasional)",
+      "pos": "pronoun",
+      "notes": "A semi-frequent alternative to sixa/siha.",
+      "created": 1797716872154,
+      "updated": 1797716872299
+    },
+    {
+      "id": "mxuxcj77-3-j6885",
+      "kalyt": "ro-",
+      "english": "plural marker",
+      "pos": "suffix",
+      "notes": "Plural suffix with a long vowel; can also be written roo. On nouns and pronouns.",
+      "created": 1797715424563,
+      "updated": 1797717443745
+    },
+    {
+      "id": "mxuz4qo8-h-d103m",
+      "kalyt": "rei",
+      "english": "to say",
+      "pos": "verb",
+      "notes": "Same word as arei.",
+      "created": 1797718420232,
+      "updated": 1797718420346
+    },
+    {
+      "id": "mxuz4qo8-a-z82co",
+      "kalyt": "haba",
+      "english": "father",
+      "pos": "noun",
+      "notes": "",
+      "created": 1797718420232,
+      "updated": 1797718420232
+    },
+    {
+      "id": "mxuxiyhf-1-voaxj",
+      "kalyt": "him",
+      "english": "polite verb ending",
+      "pos": "suffix",
+      "notes": "The polite level of the verb (Kalyt has two: plain and polite).",
+      "created": 1797715724307,
+      "updated": 1797717443745
+    },
+    {
+      "id": "mxuz4qo8-1-qeqlu",
+      "kalyt": "himee",
+      "english": "water",
+      "pos": "noun",
+      "notes": "",
+      "created": 1797718420232,
+      "updated": 1797718420232
+    },
+    {
+      "id": "mxuz4qo8-6-cawse",
+      "kalyt": "hausa",
+      "english": "house",
+      "pos": "noun",
+      "notes": "",
+      "created": 1797718420232,
+      "updated": 1797718420232
+    },
+    {
+      "id": "mxuz4qo8-m-auaat",
+      "kalyt": "jachi",
+      "english": "bad",
+      "pos": "adjective",
+      "notes": "",
+      "created": 1797718420232,
+      "updated": 1797718420232
+    },
+    {
+      "id": "mxuz4qo8-l-22m98",
+      "kalyt": "joa",
+      "english": "good",
+      "pos": "adjective",
+      "notes": "",
+      "created": 1797718420232,
+      "updated": 1797718420232
+    },
+    {
+      "id": "mxuz4qo8-8-7ot42",
+      "kalyt": "wau",
+      "english": "night",
+      "pos": "noun",
+      "notes": "",
+      "created": 1797718420232,
+      "updated": 1797718420232
+    },
+    {
+      "id": "mxuz4qo8-e-hm652",
+      "kalyt": "yoka",
+      "english": "to go",
+      "pos": "verb",
+      "notes": "",
+      "created": 1797718420232,
+      "updated": 1797718420232
+    },
+    {
+      "id": "mxuz4qo8-9-rvnbt",
+      "kalyt": "ama",
+      "english": "mother",
+      "pos": "noun",
+      "notes": "",
+      "created": 1797718420232,
+      "updated": 1797718420232
+    },
+    {
+      "id": "mxuz4qo8-i-71vdt",
+      "kalyt": "arei",
+      "english": "to say",
+      "pos": "verb",
+      "notes": "Same word as rei.",
+      "created": 1797718420232,
+      "updated": 1797718420346
+    },
+    {
+      "id": "mxuxs5dr-3-5y1bg",
+      "kalyt": "udo",
+      "english": "this",
+      "pos": "determiner",
+      "notes": "",
+      "created": 1797716153151,
+      "updated": 1797716153151
+    },
+    {
+      "id": "mxuxs5dr-5-o8lsp",
+      "kalyt": "udo sixa",
+      "english": "I (polite)",
+      "pos": "pronoun",
+      "notes": "",
+      "created": 1797716153151,
+      "updated": 1797716153151
+    },
+    {
+      "id": "mxuxs5dr-6-24gwp",
+      "kalyt": "udosixa",
+      "english": "I (polite; udo sixa written as one word)",
+      "pos": "pronoun",
+      "notes": "",
+      "created": 1797716153151,
+      "updated": 1797716153151
+    },
+    {
+      "id": "mxuy7k62-2-lggtz",
+      "kalyt": "ushi",
+      "english": "I (plain)",
+      "pos": "pronoun",
+      "notes": "Same word as uji (sh and j are interchangeable here). The most common plain \"I\"; dialects have others.",
+      "created": 1797716872154,
+      "updated": 1797716872299
+    },
+    {
+      "id": "mxuy7k62-3-imr4n",
+      "kalyt": "uji",
+      "english": "I (plain)",
+      "pos": "pronoun",
+      "notes": "Same word as ushi (sh and j are interchangeable here). The most common plain \"I\"; dialects have others.",
+      "created": 1797716872154,
+      "updated": 1797716872299
+    }
+  ]
 }

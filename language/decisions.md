@@ -22,3 +22,32 @@ choices stay consistent with earlier ones. For script and editor decisions, see 
   mirrored left to right, closely followed by u.
 - **2026-12-19**: Added the letters x (/x/: h with a parallel line closely above its top line)
   and dh (/ð/: j with a parallel line closely below its bottom line).
+- **2026-12-19**: Kalyt has relatively little conjugation. (Its word order was first recorded as
+  SVO, then changed to SOV the same day.)
+- **2026-12-19**: Basic word order is SOV. Modifiers come before the noun; Korean-like
+  postpositions; no subject–object marking. Tense uses a "will" word and a "did" word (like
+  Chinese 会 and 了). Verbs conjugate for politeness, and there are polite pronouns from the Kumita
+  side, though politeness is not a big focus. Plural is a word appended to the noun. Questions
+  are marked with a question word or particle.
+- **2026-12-19**: The "will" word goes before the verb and the "did" word after it, as with
+  Chinese 会 and 了. Plural is a suffix (not a separate word, as first recorded). The question
+  particle ends the sentence. Politeness has two levels; the polite form is a verb ending.
+- **2026-12-19**: Words may be spelled with r or l freely, word by word.
+- **2026-12-19**: Polite pronouns, from Kumita, built on sixa/siha ("person" as an element in a
+  conversation): udo sixa "I" (udo "this"), ge sixa "you" (ge "face, facing"), tasixa
+  "he, she" (no gender). The space is often dropped (udosixa, gesixa). sixa alone occasionally
+  means "it".
+- **2026-12-19**: The polite third-person pronoun is tashixa (revised from tasixa); its ta is a
+  contraction of tax "that", which is not the most common word for "that". ge is both a noun and
+  a verb. sixa and siha are equally common. Pronoun plurals take the plural suffix.
+- **2026-12-19**: Most common Kalyt words come from Kumita; Nadeul gave the more complex
+  loanwords. Kumita-derived words generally end in vowels, as Kumita uses a syllabary-like
+  writing system (like Japanese).
+- **2026-12-19**: shixa is a semi-frequent alternative to sixa/siha. Plain pronouns differ by
+  dialect; the most common are ushi/uji "I", geshi/geji "you", tashi/taji "he, she". sh and j
+  are considered phonetically similar and may alternate in the most common words.
+- **2026-12-19**: Grammar words: sele "will", sa "did", ka (question particle), -ro- (plural
+  suffix with a long vowel, also written -roo), -him (polite verb ending).
+- **2026-12-19**: Polite pronouns form their plural by splitting into their two parts and putting
+  the plural suffix on the first: udosixa → udoroo sixa.
+- **2026-12-19**: Polite plurals: geroo sixa "you all", taroo shixa "they".

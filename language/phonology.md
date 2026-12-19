@@ -13,9 +13,12 @@ alphabetical order of its own):
 
 k g t d p b f v m n ng s sh ts tsh l h x j dh w y z
 
-- **l** and **r** are not distinguished: one letter, and `r` is typed as an alias for it.
+- **l** and **r** are not distinguished: one letter, and `r` is typed as an alias for it. Each
+  word may be spelled with either, as its writer chooses.
 - **ts** can also be typed `c`, and **tsh** `ch` (`c'h` is ts + h).
 - **j** can be either /dʒ/ or /ʒ/.
+- **sh** and **j** are considered phonetically similar. In the most common words they may be
+  interchangeable alternatives (ushi / uji "I").
 - Other phonetic values (IPA): _to be decided / recorded_.
 
 ## Vowels
