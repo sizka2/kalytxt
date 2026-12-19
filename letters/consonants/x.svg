@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Kalyt letter "x": "h" (an open ">" across the spine, turned so its lower side rises 12 degrees) with a second line closely above its top line, parallel to it (12 units apart, the same length). Drawn 9 units lower than h to make room. -->
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+     xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+     width="100" height="85" viewBox="0 0 100 85">
+  <sodipodi:namedview pagecolor="#ffffff" bordercolor="#999999" showguides="true" inkscape:current-layer="letter">
+    <sodipodi:guide position="50,0" orientation="1,0" inkscape:label="spine" inkscape:color="#3a7bd5"/>
+  </sodipodi:namedview>
+  <g id="guide" inkscape:groupmode="layer" inkscape:label="guide (not exported)" sodipodi:insensitive="true" opacity="0.3">
+    <line x1="50" y1="-20" x2="50" y2="100" stroke="#3a7bd5" stroke-width="6"/>
+  </g>
+  <g id="letter" inkscape:groupmode="layer" inkscape:label="letter">
+    <path d="M40.7 4.2 L95.4 54.4 M32.6 13 L87.3 63.2 L14.7 78.6" fill="none" stroke="#000000" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

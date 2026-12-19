@@ -1,0 +1,34 @@
+# Kalyt's world
+
+Kalyt belongs to a larger world: it is not a language in a void.
+
+## Origin
+
+Kalyt is a **creole** of two main languages:
+
+- **Kumita**: for now, think of it roughly as a mix of German and Korean.
+- **Nadeul**: for now, think of it roughly as a mix of Welsh, Macedonian and Georgian.
+
+These comparisons are working approximations of what the two languages are like. Kumita and
+Nadeul have not been worked out in their own right yet.
+
+## Dialects
+
+Kalyt has become very widespread, and several dialects have arisen. This project records only the
+most common form of Kalyt, which is a subset of all its forms.
+
+## What each language gave
+
+- **Kumita** gave most of Kalyt's grammar.
+- **Nadeul** gave mostly vocabulary.
+
+Source words in Kumita or Nadeul are not recorded, and Claude does not make them up.
+
+## What follows from being a creole
+
+- Kalyt's syntax is fairly freeform (see [grammar.md](grammar.md)).
+- Its common vocabulary is fairly simple.
+
+## To be decided
+
+- Where and how the two languages came into contact.

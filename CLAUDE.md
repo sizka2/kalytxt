@@ -54,8 +54,10 @@ Vowels:
 - **ae**: three dashes like a/e, closely packed (centres 12 apart, against e's 18).
 - **ei**: two i dashes, closely packed (the second 20 lower).
 - **oi**: the o cross with an i on the spine very close below it; rises like o.
+- **au**: an i dash mirrored left to right (bottom right to top left), closely followed by u
+  (the same gap as in oi).
 
-Consonants (palette order: k g t d p b f v m n ng s sh ts tsh l h j w y z):
+Consonants (palette order: k g t d p b f v m n ng s sh ts tsh l h x j dh w y z):
 - **s**: a steep line left of the spine, bottom left to top right, its top meeting the spine
   but never crossing it; 1.5× tall, with a large hang so its vowel isn't pushed far down.
 - **k**: the same line as s, same height; from its bottom end a 55° tail runs up and right
@@ -82,6 +84,10 @@ Consonants (palette order: k g t d p b f v m n ng s sh ts tsh l h j w y z):
   longer on both sides; slightly flattened.
 - **h**: an open ">" across the spine, turned about 15° clockwise so its lower side rises 12°.
 - **j**: h mirrored, then turned so its upper line rises 12° (in effect, h upside down).
+- **x**: h with a second line closely above its top line, parallel to it (12 units apart, the
+  same length).
+- **dh**: j with a second line closely below its bottom line, parallel to it; exactly x turned
+  180°. noRaise, since that line reaches right of the spine where a raised o would sit.
 - **w**: u at twice the size (consonant height).
 - **y**: i at twice the size.
 
@@ -117,7 +123,7 @@ designer: Claude proposes, the user decides.**
   (offer a few options, with reasons), and record only what the user accepts. The editor's sample
   text ("kalita ne sunako", …) is not real Kalyt.
 - **Files are the record:** language/lexicon.json (the dictionary; it will be published read-only),
-  phonology.md, grammar.md, decisions.md (a dated log of decisions and their reasons). Read the
+  world.md (Kalyt's origin: a creole of Kumita and Nadeul), phonology.md, grammar.md, decisions.md (a dated log of decisions and their reasons). Read the
   relevant files before proposing anything, and keep proposals consistent with them. If a request
   contradicts something recorded, point it out instead of silently overwriting it.
 - **Change the lexicon with the tool, not by hand:** `npm run lexicon -- add "word = english; sense (pos)"`

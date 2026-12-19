@@ -10,6 +10,7 @@ repository until you want them published.
 | File | What's in it |
 | --- | --- |
 | [lexicon.json](lexicon.json) | The dictionary: every word, with English, part of speech and notes |
+| [world.md](world.md) | Kalyt's place in its world: a creole of Kumita and Nadeul |
 | [phonology.md](phonology.md) | Sounds, and how they are spelled in romanization and the script |
 | [grammar.md](grammar.md) | Grammar: word order, morphology, and so on |
 | [decisions.md](decisions.md) | A dated log of design decisions and the reasons for them |

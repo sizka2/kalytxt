@@ -5,6 +5,9 @@ takes shape:
 
 ## Word order
 
+As a creole (see [world.md](world.md)), Kalyt's syntax is fairly freeform. The details are still
+to be recorded.
+
 ## Nouns
 
 ## Pronouns
