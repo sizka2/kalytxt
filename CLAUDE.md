@@ -22,6 +22,7 @@ description is ambiguous. See README.md for how the code is organised.
 - "'" splits romanizations that would otherwise merge (s'h = s + h, sh = one letter; a'e = two
   vowels, ae = the diphthong). It is never drawn.
 - r and l are not distinguished: "r" is an input alias of the l letter.
+- "c" is an input alias of ts, and "ch" of tsh.
 - Numerals: upright Arabic digits in the column, no spine.
 - Punctuation: `. , ! ? "`, defined in `PUNCTUATION` in src/script.js (the source of truth).
   Marks are centred and cut the spine off; a letter right after `"` hangs its spine from it;

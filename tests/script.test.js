@@ -43,6 +43,15 @@ test('aliases: r is written with the l letter, and the text keeps the r', () => 
   assert.deepEqual(S.glyphFor('l').aliases, ['r']);
 });
 
+test('aliases: c types ts and ch types tsh', () => {
+  assert.deepEqual(kinds('ca cha'), ['ts', 'a', 'space', 'tsh', 'a']);
+  assert.deepEqual(kinds("c'ha"), ['ts', 'break', 'h', 'a']);
+  const [ch] = S.tokenize('ch');
+  assert.equal(ch.end, 2);
+  assert.deepEqual(S.glyphFor('ts').aliases, ['c']);
+  assert.deepEqual(S.glyphFor('tsh').aliases, ['ch']);
+});
+
 test("break mark separates romanizations that would merge", () => {
   assert.deepEqual(kinds("s'h"), ['s', 'break', 'h']);
   assert.deepEqual(kinds('sh'), ['sh']);

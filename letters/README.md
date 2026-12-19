@@ -77,7 +77,8 @@ it to `order` in `letters.json`.
   always extends past the bottom of the drawing.
 
 - `aliases`: other romanizations that type the same letter. Kalyt doesn't distinguish r and l,
-  so `"r": "l"` makes `r` draw the `l` letter (the text keeps whatever you typed).
+  so `"r": "l"` makes `r` draw the `l` letter (the text keeps whatever you typed). `c` and `ch`
+  are shorter ways to type `ts` and `tsh`.
 
 ## The stylised look
 

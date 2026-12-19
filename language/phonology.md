@@ -11,6 +11,7 @@ alphabetical order of its own):
 k g t d p b f v m n ng s sh ts tsh l h j w y z
 
 - **l** and **r** are not distinguished: one letter, and `r` is typed as an alias for it.
+- **ts** can also be typed `c`, and **tsh** `ch` (`c'h` is ts + h).
 - Phonetic values (IPA): _to be decided / recorded_.
 
 ## Vowels
