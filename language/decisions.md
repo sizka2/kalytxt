@@ -51,3 +51,21 @@ choices stay consistent with earlier ones. For script and editor decisions, see 
 - **2026-12-19**: Polite pronouns form their plural by splitting into their two parts and putting
   the plural suffix on the first: udosixa → udoroo sixa.
 - **2026-12-19**: Polite plurals: geroo sixa "you all", taroo shixa "they".
+- **2026-12-20**: Postpositions ne "in, at", sau "to", cu "from", wau "with" (a homonym of
+  wau "night"). Possession: owner + ja + noun. noi "not" follows the word it negates; ya/noi
+  "yes/no". No copula. Optional topic particle na. ha "and". Question words are umu "what" + a
+  noun (umu selemi "who"). naka is the common "that".
+- **2026-12-20**: New words: hoshi "child", tooya/toiya "man", furo/furau/fira "woman", nine
+  "eye", kopo "head", yilumee "name", keshi "food", woruu "road", seka "tree", hurumi "rain",
+  meixi/meihi "do, make", hau "have", ijilu "know", hokuu "want", giwa "give", mazau "sleep".
+- **2026-12-20**: wau "night" and wau "with" are an intended homonym. mano "hand".
+- **2026-12-20**: kalyt means "creole". Kalyt counts in base 10.
+- **2026-12-20**: Numbers 1–10: aeni dora chira shino kafa hooro saaro yaaro nuuka cheka; yakka
+  100, shikka 1000. Larger numbers: multiplier + power + units (dora cheka aeni = 21). No plural
+  after a number. Ordinals: dhi + number (dhi aeni "first").
+- **2026-12-20**: Word formation: compounds modifier-first, separate until very common; -ki
+  (action noun), -shi (doer); adverbs as adjective + ne before the verb (joa ne mazau);
+  reduplication intensifies; opposites with noi for less common words; Nadeul loans may keep their
+  own forms or take Kumita affixes.
+- **2026-12-20**: The doer suffix is always -shi (no -ji form); its likeness to ushi, geshi, tashi
+  and hoshi is a coincidence.

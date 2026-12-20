@@ -12,6 +12,24 @@
       "updated": 1797717443745
     },
     {
+      "id": "mxvn8cct-5-ki5eg",
+      "kalyt": "kafa",
+      "english": "five",
+      "pos": "number",
+      "notes": "",
+      "created": 1797758899085,
+      "updated": 1797758899085
+    },
+    {
+      "id": "mxvmj69k-1-57yu1",
+      "kalyt": "kalyt",
+      "english": "creole",
+      "pos": "noun",
+      "notes": "",
+      "created": 1797757724792,
+      "updated": 1797757724792
+    },
+    {
       "id": "mxuz4qo8-g-n419a",
       "kalyt": "ken",
       "english": "to see",
@@ -21,6 +39,24 @@
       "updated": 1797718420232
     },
     {
+      "id": "mxvm73u4-l-nszmo",
+      "kalyt": "keshi",
+      "english": "food",
+      "pos": "noun",
+      "notes": "",
+      "created": 1797757161772,
+      "updated": 1797757161772
+    },
+    {
+      "id": "mxvn8cct-e-1h4p2",
+      "kalyt": "ki",
+      "english": "verb to noun (the act of doing)",
+      "pos": "suffix",
+      "notes": "Makes a noun from a verb: mego \"to eat\" → megoki \"eating\".",
+      "created": 1797758899085,
+      "updated": 1797758899191
+    },
+    {
       "id": "mxuz4qo8-k-5l2c8",
       "kalyt": "kiyuna",
       "english": "small",
@@ -28,6 +64,15 @@
       "notes": "",
       "created": 1797718420232,
       "updated": 1797718420232
+    },
+    {
+      "id": "mxvm73u4-j-wfmmp",
+      "kalyt": "kopo",
+      "english": "head",
+      "pos": "noun",
+      "notes": "",
+      "created": 1797757161772,
+      "updated": 1797757161772
     },
     {
       "id": "mxuz4qo8-f-o1z7r",
@@ -93,6 +138,15 @@
       "updated": 1797716872299
     },
     {
+      "id": "mxvm73u4-u-mljts",
+      "kalyt": "giwa",
+      "english": "to give",
+      "pos": "verb",
+      "notes": "",
+      "created": 1797757161772,
+      "updated": 1797757161772
+    },
+    {
       "id": "mxuy7k62-6-cnvm8",
       "kalyt": "tashi",
       "english": "he; she (plain; third person, no gender distinction)",
@@ -115,9 +169,9 @@
       "kalyt": "tax",
       "english": "that (not the most common word for \"that\")",
       "pos": "determiner",
-      "notes": "",
+      "notes": "Not the most common word for \"that\" (that is naka). Contracted to ta in tashixa.",
       "created": 1797716534438,
-      "updated": 1797716534438
+      "updated": 1797757161921
     },
     {
       "id": "mxuy7k62-7-61adg",
@@ -129,6 +183,15 @@
       "updated": 1797716872299
     },
     {
+      "id": "mxvm73u4-d-78e10",
+      "kalyt": "tooya",
+      "english": "man",
+      "pos": "noun",
+      "notes": "Same word as toiya.",
+      "created": 1797757161772,
+      "updated": 1797757161921
+    },
+    {
       "id": "mxuz4qo8-7-8m2pv",
       "kalyt": "toi",
       "english": "day",
@@ -138,6 +201,24 @@
       "updated": 1797718420232
     },
     {
+      "id": "mxvm73u4-e-xguqk",
+      "kalyt": "toiya",
+      "english": "man",
+      "pos": "noun",
+      "notes": "Same word as tooya.",
+      "created": 1797757161772,
+      "updated": 1797757161921
+    },
+    {
+      "id": "mxvn8cct-2-44tz9",
+      "kalyt": "dora",
+      "english": "two",
+      "pos": "number",
+      "notes": "",
+      "created": 1797758899085,
+      "updated": 1797758899085
+    },
+    {
       "id": "mxuz4qo8-2-k6gpc",
       "kalyt": "bami",
       "english": "fire",
@@ -145,6 +226,42 @@
       "notes": "",
       "created": 1797718420232,
       "updated": 1797718420232
+    },
+    {
+      "id": "mxvm73u4-h-77zl4",
+      "kalyt": "fira",
+      "english": "woman",
+      "pos": "noun",
+      "notes": "Same word as furo and furau.",
+      "created": 1797757161772,
+      "updated": 1797757161921
+    },
+    {
+      "id": "mxvm73u4-f-w71ye",
+      "kalyt": "furo",
+      "english": "woman",
+      "pos": "noun",
+      "notes": "Same word as furau and fira.",
+      "created": 1797757161772,
+      "updated": 1797757161921
+    },
+    {
+      "id": "mxvm73u4-g-j1ma4",
+      "kalyt": "furau",
+      "english": "woman",
+      "pos": "noun",
+      "notes": "Same word as furo and fira.",
+      "created": 1797757161772,
+      "updated": 1797757161921
+    },
+    {
+      "id": "mxvmfus7-1-p7x51",
+      "kalyt": "mano",
+      "english": "hand",
+      "pos": "noun",
+      "notes": "",
+      "created": 1797757569943,
+      "updated": 1797757569943
     },
     {
       "id": "mxuz4qo8-c-64e9e",
@@ -165,6 +282,15 @@
       "updated": 1797718420346
     },
     {
+      "id": "mxvm73u4-v-k582b",
+      "kalyt": "mazau",
+      "english": "to sleep",
+      "pos": "verb",
+      "notes": "",
+      "created": 1797757161772,
+      "updated": 1797757161772
+    },
+    {
       "id": "mxuz4qo8-b-siljp",
       "kalyt": "mego",
       "english": "to eat",
@@ -183,6 +309,78 @@
       "updated": 1797718420232
     },
     {
+      "id": "mxvm73u4-q-ufznw",
+      "kalyt": "meihi",
+      "english": "to do; to make",
+      "pos": "verb",
+      "notes": "Same word as meixi.",
+      "created": 1797757161772,
+      "updated": 1797757161921
+    },
+    {
+      "id": "mxvm73u4-p-1z4bl",
+      "kalyt": "meixi",
+      "english": "to do; to make",
+      "pos": "verb",
+      "notes": "Same word as meihi.",
+      "created": 1797757161772,
+      "updated": 1797757161921
+    },
+    {
+      "id": "mxvm73u4-7-812lr",
+      "kalyt": "na",
+      "english": "topic marker",
+      "pos": "particle",
+      "notes": "Optional; goes after the topic.",
+      "created": 1797757161772,
+      "updated": 1797757161921
+    },
+    {
+      "id": "mxvm73u4-b-22bw0",
+      "kalyt": "naka",
+      "english": "that",
+      "pos": "determiner",
+      "notes": "The most common word for \"that\" (compare tax).",
+      "created": 1797757161772,
+      "updated": 1797757161921
+    },
+    {
+      "id": "mxvm73u4-1-741ps",
+      "kalyt": "ne",
+      "english": "in; at",
+      "pos": "postposition",
+      "notes": "Goes after its noun: hausa ne \"in the house\".",
+      "created": 1797757161772,
+      "updated": 1797757161921
+    },
+    {
+      "id": "mxvm73u4-i-tgvs6",
+      "kalyt": "nine",
+      "english": "eye",
+      "pos": "noun",
+      "notes": "",
+      "created": 1797757161772,
+      "updated": 1797757161772
+    },
+    {
+      "id": "mxvn8cct-9-nkyl4",
+      "kalyt": "nuuka",
+      "english": "nine",
+      "pos": "number",
+      "notes": "",
+      "created": 1797758899085,
+      "updated": 1797758899085
+    },
+    {
+      "id": "mxvm73u4-6-a6h0t",
+      "kalyt": "noi",
+      "english": "not; no",
+      "pos": "particle; interjection",
+      "notes": "Goes after the word it negates. Also the answer \"no\".",
+      "created": 1797757161772,
+      "updated": 1797757161921
+    },
+    {
       "id": "mxuxcj77-2-frada",
       "kalyt": "sa",
       "english": "did; completed-action marker",
@@ -190,6 +388,24 @@
       "notes": "Goes after the verb (like Chinese 了).",
       "created": 1797715424563,
       "updated": 1797717443745
+    },
+    {
+      "id": "mxvn8cct-7-walth",
+      "kalyt": "saaro",
+      "english": "seven",
+      "pos": "number",
+      "notes": "",
+      "created": 1797758899085,
+      "updated": 1797758899085
+    },
+    {
+      "id": "mxvm73u4-n-tjp25",
+      "kalyt": "seka",
+      "english": "tree",
+      "pos": "noun",
+      "notes": "",
+      "created": 1797757161772,
+      "updated": 1797757161772
     },
     {
       "id": "mxuxcj77-1-n7ig2",
@@ -237,6 +453,42 @@
       "updated": 1797718420232
     },
     {
+      "id": "mxvm73u4-2-snae3",
+      "kalyt": "sau",
+      "english": "to; toward",
+      "pos": "postposition",
+      "notes": "Goes after its noun.",
+      "created": 1797757161772,
+      "updated": 1797757161921
+    },
+    {
+      "id": "mxvn8cct-f-fgp8z",
+      "kalyt": "shi",
+      "english": "one who does (agent noun from a verb)",
+      "pos": "suffix",
+      "notes": "Makes a noun for the doer from a verb: mego \"to eat\" → megoshi \"eater\". Always -shi (never -ji); unrelated to the -shi ending of ushi, geshi, tashi and hoshi.",
+      "created": 1797758899085,
+      "updated": 1797759001262
+    },
+    {
+      "id": "mxvn8cct-c-k3vao",
+      "kalyt": "shikka",
+      "english": "thousand",
+      "pos": "number",
+      "notes": "Multiplier before shikka, as with cheka and yakka.",
+      "created": 1797758899085,
+      "updated": 1797758899191
+    },
+    {
+      "id": "mxvn8cct-4-4n7n6",
+      "kalyt": "shino",
+      "english": "four",
+      "pos": "number",
+      "notes": "",
+      "created": 1797758899085,
+      "updated": 1797758899085
+    },
+    {
       "id": "mxuy7k62-1-19mc9",
       "kalyt": "shixa",
       "english": "person (as an element in a conversation, a proto-pronoun); it (occasional)",
@@ -244,6 +496,33 @@
       "notes": "A semi-frequent alternative to sixa/siha.",
       "created": 1797716872154,
       "updated": 1797716872299
+    },
+    {
+      "id": "mxvm73u4-3-2biyz",
+      "kalyt": "cu",
+      "english": "from",
+      "pos": "postposition",
+      "notes": "Goes after its noun. c is typed for ts (also written tsu).",
+      "created": 1797757161772,
+      "updated": 1797757161921
+    },
+    {
+      "id": "mxvn8cct-a-w9hty",
+      "kalyt": "cheka",
+      "english": "ten",
+      "pos": "number",
+      "notes": "Larger numbers: multiplier + cheka + units, e.g. dora cheka \"20\", dora cheka aeni \"21\".",
+      "created": 1797758899085,
+      "updated": 1797758899191
+    },
+    {
+      "id": "mxvn8cct-3-yanpm",
+      "kalyt": "chira",
+      "english": "three",
+      "pos": "number",
+      "notes": "",
+      "created": 1797758899085,
+      "updated": 1797758899085
     },
     {
       "id": "mxuxcj77-3-j6885",
@@ -262,6 +541,15 @@
       "notes": "Same word as arei.",
       "created": 1797718420232,
       "updated": 1797718420346
+    },
+    {
+      "id": "mxvm73u4-8-fs4x5",
+      "kalyt": "ha",
+      "english": "and",
+      "pos": "conjunction",
+      "notes": "",
+      "created": 1797757161772,
+      "updated": 1797757161772
     },
     {
       "id": "mxuz4qo8-a-z82co",
@@ -291,6 +579,51 @@
       "updated": 1797718420232
     },
     {
+      "id": "mxvm73u4-t-dtfkb",
+      "kalyt": "hokuu",
+      "english": "to want",
+      "pos": "verb",
+      "notes": "",
+      "created": 1797757161772,
+      "updated": 1797757161772
+    },
+    {
+      "id": "mxvm73u4-c-b0val",
+      "kalyt": "hoshi",
+      "english": "child",
+      "pos": "noun",
+      "notes": "",
+      "created": 1797757161772,
+      "updated": 1797757161772
+    },
+    {
+      "id": "mxvn8cct-6-bikxm",
+      "kalyt": "hooro",
+      "english": "six",
+      "pos": "number",
+      "notes": "",
+      "created": 1797758899085,
+      "updated": 1797758899085
+    },
+    {
+      "id": "mxvm73u4-o-499r2",
+      "kalyt": "hurumi",
+      "english": "rain",
+      "pos": "noun",
+      "notes": "",
+      "created": 1797757161772,
+      "updated": 1797757161772
+    },
+    {
+      "id": "mxvm73u4-r-dkfcv",
+      "kalyt": "hau",
+      "english": "to have",
+      "pos": "verb",
+      "notes": "",
+      "created": 1797757161772,
+      "updated": 1797757161772
+    },
+    {
       "id": "mxuz4qo8-6-cawse",
       "kalyt": "hausa",
       "english": "house",
@@ -298,6 +631,15 @@
       "notes": "",
       "created": 1797718420232,
       "updated": 1797718420232
+    },
+    {
+      "id": "mxvm73u4-5-fefs8",
+      "kalyt": "ja",
+      "english": "possessive marker",
+      "pos": "particle",
+      "notes": "Goes after the owner: ushi ja hausa \"my house\".",
+      "created": 1797757161772,
+      "updated": 1797757161921
     },
     {
       "id": "mxuz4qo8-m-auaat",
@@ -318,13 +660,76 @@
       "updated": 1797718420232
     },
     {
+      "id": "mxvn8cct-d-j2qlx",
+      "kalyt": "dhi",
+      "english": "ordinal marker",
+      "pos": "prefix",
+      "notes": "Written before the number as its own word: dhi aeni \"first\", dhi dora \"second\".",
+      "created": 1797758899085,
+      "updated": 1797758899191
+    },
+    {
+      "id": "mxvm73u4-m-uvq58",
+      "kalyt": "woruu",
+      "english": "road",
+      "pos": "noun",
+      "notes": "",
+      "created": 1797757161772,
+      "updated": 1797757161772
+    },
+    {
       "id": "mxuz4qo8-8-7ot42",
       "kalyt": "wau",
       "english": "night",
       "pos": "noun",
-      "notes": "",
+      "notes": "Same spelling as wau \"with\" (postposition).",
       "created": 1797718420232,
-      "updated": 1797718420232
+      "updated": 1797757161921
+    },
+    {
+      "id": "mxvm73u4-4-kmgc1",
+      "kalyt": "wau",
+      "english": "with (together with; using)",
+      "pos": "postposition",
+      "notes": "Goes after its noun. Same spelling as wau \"night\".",
+      "created": 1797757161772,
+      "updated": 1797757161921
+    },
+    {
+      "id": "mxvm73u4-9-r87a2",
+      "kalyt": "ya",
+      "english": "yes",
+      "pos": "interjection",
+      "notes": "",
+      "created": 1797757161772,
+      "updated": 1797757161772
+    },
+    {
+      "id": "mxvn8cct-b-dbl9k",
+      "kalyt": "yakka",
+      "english": "hundred",
+      "pos": "number",
+      "notes": "chira yakka kafa = 305 (multiplier before yakka, as with cheka).",
+      "created": 1797758899085,
+      "updated": 1797758899191
+    },
+    {
+      "id": "mxvn8cct-8-ke4y3",
+      "kalyt": "yaaro",
+      "english": "eight",
+      "pos": "number",
+      "notes": "",
+      "created": 1797758899085,
+      "updated": 1797758899085
+    },
+    {
+      "id": "mxvm73u4-k-ib4yl",
+      "kalyt": "yilumee",
+      "english": "name",
+      "pos": "noun",
+      "notes": "",
+      "created": 1797757161772,
+      "updated": 1797757161772
     },
     {
       "id": "mxuz4qo8-e-hm652",
@@ -354,6 +759,15 @@
       "updated": 1797718420346
     },
     {
+      "id": "mxvm73u4-s-rj6xb",
+      "kalyt": "ijilu",
+      "english": "to know",
+      "pos": "verb",
+      "notes": "",
+      "created": 1797757161772,
+      "updated": 1797757161772
+    },
+    {
       "id": "mxuxs5dr-3-5y1bg",
       "kalyt": "udo",
       "english": "this",
@@ -381,6 +795,15 @@
       "updated": 1797716153151
     },
     {
+      "id": "mxvm73u4-a-d0p2a",
+      "kalyt": "umu",
+      "english": "what; question element",
+      "pos": "question word",
+      "notes": "Combines with nouns to make question words: umu selemi \"who\", umu toi \"when\", umu hausa ne \"where\". Used with the question particle ka.",
+      "created": 1797757161772,
+      "updated": 1797757161921
+    },
+    {
       "id": "mxuy7k62-2-lggtz",
       "kalyt": "ushi",
       "english": "I (plain)",
@@ -397,6 +820,15 @@
       "notes": "Same word as ushi (sh and j are interchangeable here). The most common plain \"I\"; dialects have others.",
       "created": 1797716872154,
       "updated": 1797716872299
+    },
+    {
+      "id": "mxvn8cct-1-hlkjw",
+      "kalyt": "aeni",
+      "english": "one",
+      "pos": "number",
+      "notes": "",
+      "created": 1797758899085,
+      "updated": 1797758899085
     }
   ]
 }
