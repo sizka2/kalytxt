@@ -77,27 +77,19 @@ The current document is also kept in the browser's local storage between visits.
 
 ## The lexicon
 
-The **Lexicon** tab is a dictionary of Kalyt words with their English translations. Each entry
-shows the word in the script beside its romanization, part of speech, translation(s) and notes.
+The **Lexicon** tab shows the published Kalyt dictionary, `language/lexicon.json`, read-only.
+Each entry shows the word in the script beside its romanization, part of speech, translation(s)
+and notes. Search matches either language; **Incomplete only** lists entries still missing the
+Kalyt word or the English; **Kalyt order** sorts by the letters in palette order (k g t d … then
+the vowels).
 
-- **Adding** is quick: type the romanization (the script appears as you type), <kbd>Tab</kbd>, the
-  English, <kbd>Enter</kbd>. Separate senses with `;` (`house; home`).
-- **Any field can be left empty.** Entries missing the Kalyt word or the English are marked
-  *incomplete*; choose **Incomplete only** to list them and fill them in later.
-- **Add many at once…** takes one entry per line: `kalita = house; home (noun)`, just `moe`, or
-  `= water`. Two columns pasted from a spreadsheet work too.
-- **Add to lexicon** in the Text tab starts an entry from the selected word (or the word at the caret).
-- Click an entry to edit it (<kbd>Enter</kbd> or <kbd>Ctrl</kbd>+<kbd>Enter</kbd> saves,
-  <kbd>Esc</kbd> cancels). Deleting can be undone from the status bar.
-- Search matches either language. **Kalyt order** sorts by the letters in palette order
-  (k g t d … then the vowels).
+The tab reads the file from the site each time it is opened, when the page comes back into view,
+and every minute while it is open, so changes to the file show up without a reload. Visitors
+cannot add, edit, import or export entries: the lexicon is changed only with the command line
+tool, `npm run lexicon` (see [language/](language/README.md)).
 
-The lexicon is kept in the browser's local storage. **Export** saves it as a JSON file
-(`kalyt-lexicon.json`). **Import** merges a file in: new entries are added, and an entry already present
-is replaced only if the file's copy is newer. Export now and then to keep a backup.
-
-The language itself (the published lexicon, phonology and grammar notes) lives in
-[language/](language/README.md); `npm run lexicon` manages `language/lexicon.json` from the command line.
+The file has to be fetched over http, so a page opened straight from disk cannot show it. To
+preview locally, run `npm run serve` and open http://localhost:8080/.
 
 ## Files
 
@@ -120,10 +112,11 @@ src/render.js     draws laid-out text as SVG (editor, export, lexicon words)
 src/app.js        tabs: switches views, keeps the open one in the URL (#lexicon)
 src/editor.js     the text view: caret, input, selection, undo, files
 src/lexicon-data.js  lexicon entries: adding, search, Kalyt order, files (pure; tested)
-src/lexicon.js    the lexicon view
+src/lexicon.js    the lexicon view: shows language/lexicon.json, read-only
 src/styles.css
 language/         the Kalyt language: lexicon.json, phonology, grammar, decisions (see language/README.md)
 tools/lexicon.js  command line tool for language/lexicon.json (npm run lexicon)
+tools/serve.js    local preview server (npm run serve)
 tests/            node:test unit tests
 ```
 

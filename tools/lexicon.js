@@ -9,7 +9,7 @@
  *   npm run lexicon -- list               everything, in Kalyt order
  *   npm run lexicon -- incomplete         entries missing the Kalyt or the English
  *   npm run lexicon -- check              spelling problems and duplicates (exit 1 if any)
- *   npm run lexicon -- import <file>      merge a lexicon exported from the website
+ *   npm run lexicon -- import <file>      merge another lexicon file (newer copies win)
  *
  * --file <path> works on another lexicon file.
  */

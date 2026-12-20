@@ -109,9 +109,10 @@ keep data logic in pure, tested modules (like src/lexicon-data.js).
 
 Lexicon entries: `{ id, kalyt, english, pos, notes, created, updated }`, where `kalyt` is the
 romanization. Any field may be empty (incomplete entries are allowed by design); only fully
-empty entries are refused. Stored in localStorage `kalytxt.lexicon`; exported and imported as JSON.
-The user plans to replace visitor editing with one read-only published lexicon
-(language/lexicon.json); don't deepen per-visitor editing or sharing without asking.
+empty entries are refused. The Lexicon tab is read-only: it fetches language/lexicon.json (and
+refetches it when shown, on return to the page, and every minute), so the file is the only
+lexicon. Visitors cannot add, edit, import or export; don't bring that back without asking.
+Preview locally with `npm run serve` (a page opened from disk cannot fetch the file).
 
 ## The language (language/)
 

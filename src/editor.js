@@ -422,21 +422,6 @@
     ]);
   }
 
-  // The selected text, or else the word the caret is in or next to, without
-  // punctuation at its ends: what "Add to lexicon" defines.
-  function wordAtCaret() {
-    const [a, b] = selRange();
-    let s0 = a, s1 = b;
-    if (a === b) {
-      while (s0 > 0 && !/\s/.test(state.text[s0 - 1])) s0--;
-      while (s1 < state.text.length && !/\s/.test(state.text[s1])) s1++;
-    }
-    const edge = (ch) => /\s/.test(ch) || ch in S.PUNCTUATION;
-    while (s0 < s1 && edge(state.text[s0])) s0++;
-    while (s1 > s0 && edge(state.text[s1 - 1])) s1--;
-    return state.text.slice(s0, s1);
-  }
-
   // ---- Files -------------------------------------------------------------------
 
   function download(name, data, type) {
@@ -557,9 +542,6 @@
   $('btn-open').addEventListener('click', openFile);
   $('btn-save').addEventListener('click', () => save(false));
   $('btn-export').addEventListener('click', exportSvg);
-  $('btn-define').addEventListener('click', () => {
-    window.dispatchEvent(new CustomEvent('kalytxt:define', { detail: { kalyt: wordAtCaret() } }));
-  });
   window.addEventListener('kalytxt:tab', (e) => {
     if (e.detail.tab !== 'text') return;
     render();

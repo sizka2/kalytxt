@@ -1,8 +1,8 @@
 # The Kalyt language
 
 Material for Kalyt itself, as opposed to the editor. These files are the source of truth for the
-language. They are also what will be published: once the lexicon is ready, the website will show
-`lexicon.json` read-only.
+language. They are also what is published: the website's Lexicon tab shows `lexicon.json`, read-only, and
+picks up changes to it automatically.
 
 The repository is public, so anything committed here can be seen. Keep private drafts outside the
 repository until you want them published.
@@ -17,10 +17,10 @@ repository until you want them published.
 
 ## The lexicon
 
-`lexicon.json` uses the same format as the Lexicon tab's **Export** button. Entries look like this:
+Entries in `lexicon.json` look like this:
 
 ```json
-{ "id": "…", "kalyt": "kalita", "english": "house; home", "pos": "noun", "notes": "", "created": 0, "updated": 0 }
+{ "id": "…", "kalyt": "hausa", "english": "house", "pos": "noun", "notes": "", "created": 0, "updated": 0 }
 ```
 
 - `kalyt` is the romanization as typed in the editor, lower case only (capitals are written as
@@ -37,8 +37,8 @@ npm run lexicon -- find house
 npm run lexicon -- list            # everything, in Kalyt order
 npm run lexicon -- incomplete      # entries missing the Kalyt or the English
 npm run lexicon -- check           # spelling problems and duplicates
-npm run lexicon -- import ~/Downloads/kalyt-lexicon.json   # merge an export from the website
+npm run lexicon -- import other-lexicon.json   # merge another lexicon file (newer copies win)
 ```
 
-To move entries the other way, use **Import** in the website's Lexicon tab and choose this file.
+The website cannot change the lexicon: this tool is the only way to edit it.
 `npm test` also checks that every word in the lexicon is valid romanization.

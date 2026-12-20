@@ -18,11 +18,6 @@
       <button id="btn-open" type="button" title="Ctrl+O">Open…</button>
       <button id="btn-save" type="button" title="Ctrl+S (Ctrl+Shift+S: save as)">Save</button>
       <button id="btn-export" type="button">Export SVG</button>
-      <button id="btn-define" type="button" title="Add the selected word (or the word at the caret) to the lexicon">Add to lexicon</button>
-    </span>
-    <span class="tools" data-for="lexicon">
-      <button id="lex-import" type="button" title="Add entries from a lexicon file">Import…</button>
-      <button id="lex-export" type="button" title="Save the whole lexicon as a file">Export</button>
     </span>
     <span class="spacer"></span>
     <label data-for="text">Size <input id="opt-size" type="range" min="24" max="96" step="2"></label>
@@ -51,24 +46,7 @@
   </main>
 
   <main id="view-lexicon" class="view lexicon" role="tabpanel" aria-labelledby="tab-lexicon" data-view="lexicon" hidden>
-    <form id="lex-add" class="lex-add" autocomplete="off">
-      <div class="lex-add-preview" id="lex-add-preview" aria-hidden="true"></div>
-      <div class="lex-add-fields">
-        <label>Kalyt <input id="lex-kalyt" name="kalyt" spellcheck="false" autocapitalize="off" placeholder="romanization, e.g. kalita"></label>
-        <label>English <input id="lex-english" name="english" placeholder="translation; another sense"></label>
-        <label class="narrow">Part of speech <input id="lex-pos" name="pos" list="lex-pos-list" placeholder="noun"></label>
-        <button type="submit" class="primary">Add</button>
-      </div>
-      <p class="lex-add-hint" id="lex-add-hint">
-        <kbd>Enter</kbd> adds the entry; any field can be left empty and filled in later.
-        <button type="button" id="lex-bulk-toggle" class="link">Add many at once…</button>
-      </p>
-      <div id="lex-bulk" class="lex-bulk" hidden>
-        <textarea id="lex-bulk-text" rows="6" spellcheck="false" placeholder="One entry per line:&#10;kalita = house; home (noun)&#10;sunako = to sing&#10;moe"></textarea>
-        <div><button type="button" id="lex-bulk-add" class="primary">Add lines</button> <button type="button" id="lex-bulk-cancel">Cancel</button></div>
-      </div>
-      <datalist id="lex-pos-list"></datalist>
-    </form>
+    <p class="lex-intro">The Kalyt dictionary. It is read-only, and it updates automatically when the published lexicon changes.</p>
     <div class="lex-bar">
       <input id="lex-search" type="search" placeholder="Search Kalyt or English…" aria-label="Search the lexicon">
       <select id="lex-filter" aria-label="Show">
@@ -83,7 +61,6 @@
       <span id="lex-count" class="lex-count"></span>
     </div>
     <ol id="lex-list" class="lex-list"></ol>
-    <input id="lex-file" type="file" accept=".json,application/json" hidden>
   </main>
 
   <footer id="status" class="status" data-for="text"></footer>
