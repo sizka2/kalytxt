@@ -736,9 +736,9 @@
       "kalyt": "na",
       "english": "topic marker",
       "pos": "particle",
-      "notes": "Optional; goes after the topic.",
+      "notes": "Goes after the topic. Used in most declarative sentences: ushi na himee mashi \"I drink water\".",
       "created": 1797757161772,
-      "updated": 1797757161921
+      "updated": 1797798770127
     },
     {
       "id": "mxvm73u4-b-22bw0",
@@ -1231,9 +1231,9 @@
       "kalyt": "ha",
       "english": "and",
       "pos": "conjunction",
-      "notes": "",
+      "notes": "Only directly joins two nouns: keshi ha himee \"food and water\". In all other cases odo is used.",
       "created": 1797757161772,
-      "updated": 1797757161772
+      "updated": 1797798920273
     },
     {
       "id": "mxuz4qo8-a-z82co",
@@ -1828,6 +1828,15 @@
       "notes": "iyeri \"to live\" + -mozu.",
       "created": 1797797012118,
       "updated": 1797797012118
+    },
+    {
+      "id": "mxwayyg6-1-jfwyl",
+      "kalyt": "odo",
+      "english": "and",
+      "pos": "conjunction",
+      "notes": "Used in all cases except directly joining two nouns (which uses ha): ushi na keshi mego sa odo himee mashi sa \"I ate food and drank water\".",
+      "created": 1797798770127,
+      "updated": 1797798770127
     },
     {
       "id": "mxw9x971-27-dhx9n",

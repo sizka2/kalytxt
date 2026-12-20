@@ -116,3 +116,9 @@ choices stay consistent with earlier ones. For script and editor decisions, see 
 - **2026-12-20**: dau ne xacha "die" is a common Kumita euphemism (dau "two (halves)", xacha
   "split, separate, cut"), reflecting Kumita speakers' dualistic belief that at death the spirit
   rises and the body falls.
+- **2026-12-20**: na is used in most declarative sentences (not just occasionally). Time words
+  go before or after the subject. Question words stay in place (geshi umu mego sa ka?).
+  Subjects are dropped when context makes them clear. -him comes before sa (megohim sa); noi
+  comes after sa (mego sa noi). Eating and drinking need separate verbs.
+- **2026-12-20**: odo "and" is used in all cases except directly joining two nouns, which uses
+  ha: ushi na keshi mego sa odo himee mashi sa.

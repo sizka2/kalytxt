@@ -13,8 +13,10 @@ As a creole (see [world.md](world.md)), Kalyt's syntax is fairly freeform, but i
   **ne** "in, at", **sau** "to, toward", **cu** "from", **wau** "with" (together with; using).
   Example: hausa ne "in the house".
 - **Place words:** **uka** "here" and **naka** "there" take ne like nouns: uka ne, naka ne.
-- **Topic:** an optional particle **na** can follow the topic of the sentence:
-  ushi na himee mashi "as for me, (I) drink water".
+- **Topic:** the particle **na** follows the topic of the sentence. It is used in most
+  declarative sentences: ushi na himee mashi "I drink water" (as for me, (I) drink water).
+- **Time words** can go before or after the subject of a declarative sentence.
+- **Dropped subjects:** the subject is left out when context makes it clear.
 
 ## Nouns
 
@@ -70,6 +72,7 @@ Kalyt has relatively little conjugation.
 - **Commands:** the particle **me** after the verb: yoka me "go!".
 - **Politeness:** two levels, plain and polite. The polite form is the verb ending **-him**.
   Politeness is not a big focus in Kalyt otherwise.
+- **Order on the verb:** -him comes before sa: megohim sa "ate" (polite).
 - **Existence:** "there is" is expressed with **hau** "have", like Chinese 有:
   hausa ne selemi hau "there is a person in the house".
 
@@ -101,7 +104,9 @@ Modifiers come before the noun (see Word order).
 
 ## Joining clauses
 
-- **ha** "and", **hoa** "or", **ado** "but".
+- **and:** **ha** only directly joins two nouns (keshi ha himee "food and water"); **odo** is used in all other cases:
+  ushi na keshi mego sa odo himee mashi sa "I ate food and drank water".
+- **hoa** "or", **ado** "but".
 - **Because:** the reason clause + **cu** "from", then the main clause.
 - **If:** the particle **ucu** ends the condition clause, then the main clause follows.
 
@@ -118,12 +123,14 @@ Questions are marked with the particle **ka** at the end of the sentence.
 | umu toi | when (what day) |
 | umu hausa ne | where (in what house) |
 
-They are used together with ka.
+They are used together with ka, and stay in the place of the word they ask about:
+geshi umu mego sa ka? "what did you eat?"
 
 ## Negation
 
 **noi** "not" goes **after** the word it negates: after the verb to negate the action
-(mashi noi "don't drink"), or after another word to negate just that word. It is also the answer "no" ("yes" is **ya**).
+(mashi noi "don't drink"), or after another word to negate just that word. With sa, noi
+comes last: mego sa noi "didn't eat". It is also the answer "no" ("yes" is **ya**).
 
 ## Particles and function words
 
@@ -138,10 +145,10 @@ They are used together with ka.
 - **ne** "in, at", **sau** "to", **cu** "from" (also "than" and "because"), **wau** "with":
   postpositions
 - **ja**: possessive, after the owner; also links a relative clause to its noun
-- **na**: optional topic marker
+- **na**: topic marker, used in most declarative sentences
 - **noi**: "not" (after the negated word); "no"
 - **ya**: "yes"
-- **ha**: "and"
+- **ha**: "and" between two nouns; **odo**: "and" in all other cases
 - **umu**: question element, "what"
 
 In the lexicon, suffixes are written without the leading dash (`ro-`, `him`), because a leading
