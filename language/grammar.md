@@ -153,7 +153,10 @@ In the lexicon, suffixes are written without the leading dash (`ro-`, `him`), be
   written as separate words, and joined only once very common (as udo sixa became udosixa).
 - **-ki** makes a noun of the action from a verb: mego "to eat" → megoki "eating".
 - **-shi** makes a noun for the doer: mego → megoshi "eater". It is always -shi (never -ji),
-  and is unrelated to the -shi ending of ushi, geshi, tashi and hoshi.
+  and is unrelated to the -shi ending of ushi, geshi, tashi and hoshi. -shi is only used for
+  people.
+- **-mozu** is like -shi, but for doers that are not people: iyeri "to live" → iyerimozu
+  "animal".
 - **Reduplication** intensifies: kowona kowona "very big".
 - **Opposites:** common words have their own opposites (joa "good", jachi "bad"). For less common
   words, an opposite can be formed with **noi**.

@@ -90,3 +90,29 @@ choices stay consistent with earlier ones. For script and editor decisions, see 
   "hello" and "goodbye". Nadeul loans: gaamed "book", nadhi "city", maxsil "law".
 - **2026-12-20**: mod "die" is a Nadeul loan: Kumita had no commonly used word for death, only
   many euphemisms, some of which persist in Kalyt.
+- **2026-12-20**: Body words: keki "ear", biko "nose", satemi "leg", satau "foot", koffa
+  "hair", kurisu "blood", gocu "bone", dooji "heart".
+- **2026-12-20**: Kinship: hoi "relation", jung "group", hoijung "family", hoishi "relative"
+  (also kurisu hoi "blood relation"), tae "generation, batch", hoitae "generation within a
+  family", yoo "fellow" (compare yooshi "friend"), hoitae yoo / taeyoo "sibling", sooma / seema
+  "older brother / sister", sooji / seeji "younger brother / sister", mabata "spouse".
+- **2026-12-20**: goona leans toward "ancient" and describes only things and ideas; haaro is
+  "old" for people.
+- **2026-12-20**: -mozu is like -shi but for non-people (iyerimozu "animal"); -shi is only for
+  people.
+- **2026-12-20**: Kumita's people were landlocked: bausoo (Kumita-derived) is a seafaring ship
+  they did not have themselves; lastra (Nadeul-derived) "boat, ship"; kenowa "canoe". There is
+  no Kumita-derived word for work in general.
+- **2026-12-20**: More words: huruza "wind", noiya "cloud", yeri "star", suuho "snow", hepi
+  "leaf", lau "flower", coo "grass", haazi "horse", urumya "cat", yedoo "egg", gizu "meat",
+  koora "door", curo "clothes", xada/xaeda "knife", ardha "money", sodo "sit", can "stand",
+  kunpa "run", tara "take", amoi "play", seko/grawe "write" and ayoo/chetal "read" (both pairs
+  used), goi/kaun "open/close", yuyudo "help", tauwen "wait", mavi "find", gagau "laugh",
+  ushuu "cry", pave/gowell "buy/sell", yomo "learn", chau "teach", towoo/gito "long/short",
+  yoxa/dei "high/low", tong/hoya "heavy/light", chikau/zoroi "fast/slow", yaruma "beautiful",
+  yauze "young", dhaeyed "true" (Nadeul), yufi/seha/oworu "red/white/black".
+- **2026-12-20**: masheb "work" is a Nadeul loan. Kalyt has no specific word for old people.
+  seko "write" and ayoo "read" are Kumita-derived; grawe and chetal are Nadeul-derived.
+- **2026-12-20**: dau ne xacha "die" is a common Kumita euphemism (dau "two (halves)", xacha
+  "split, separate, cut"), reflecting Kumita speakers' dualistic belief that at death the spirit
+  rises and the body falls.

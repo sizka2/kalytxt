@@ -27,6 +27,15 @@ most common form of Kalyt, which is a subset of all its forms.
 - Some common words come from Nadeul where Kumita had no usual word. Kumita had no commonly used
   word for death, only many euphemisms (some of which persist in Kalyt), so "to die" is the
   Nadeul loan **mod**.
+  One common Kumita euphemism that survives is **dau ne xacha** (dau "two (halves)", xacha
+  "split, separate, cut"). It reflects the dualistic belief of Kumita speakers that when the body
+  dies, the spirit rises and the body falls.
+- Kalyt has no Kumita-derived word for work in general; it uses the Nadeul loan **masheb**.
+- Some meanings have both a Kumita-derived and a Nadeul-derived word in use: seko / grawe
+  "write" and ayoo / chetal "read" (Kumita first).
+- Kumita's people were a **landlocked civilisation** with no seafaring ships of their own.
+  Kalyt has a Kumita-derived word for such ships (bausoo), a Nadeul-derived word for boat or
+  ship (lastra), and kenowa "canoe".
 
 Source words in Kumita or Nadeul are not recorded, and Claude does not make them up.
 
