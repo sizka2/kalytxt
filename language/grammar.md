@@ -12,6 +12,7 @@ As a creole (see [world.md](world.md)), Kalyt's syntax is fairly freeform, but i
 - Kalyt uses **postpositions**, as in Korean (the relation word comes after its noun):
   **ne** "in, at", **sau** "to, toward", **cu** "from", **wau** "with" (together with; using).
   Example: hausa ne "in the house".
+- **Place words:** **uka** "here" and **naka** "there" take ne like nouns: uka ne, naka ne.
 - **Topic:** an optional particle **na** can follow the topic of the sentence:
   ushi na himee mashi "as for me, (I) drink water".
 
@@ -63,8 +64,14 @@ Kalyt has relatively little conjugation.
 
 - **Tense:** **sele** "will" and **sa** "did", working much like Chinese 会 and 了, and placed
   the same way: sele comes before the verb, sa after it.
+- **Ongoing action:** **dae** before the verb: dae mego "is eating".
+- **Ability:** **sele** before the verb also means "can" (a second use of sele "will"). Which meaning
+  is intended is left to context.
+- **Commands:** the particle **me** after the verb: yoka me "go!".
 - **Politeness:** two levels, plain and polite. The polite form is the verb ending **-him**.
   Politeness is not a big focus in Kalyt otherwise.
+- **Existence:** "there is" is expressed with **hau** "have", like Chinese 有:
+  hausa ne selemi hau "there is a person in the house".
 
 ## Modifiers
 
@@ -74,8 +81,29 @@ Modifiers come before the noun (see Word order).
   (literally "sleep in good").
 - **No copula:** "to be" is not expressed with adjectives and nouns: hausa kowona "the house is
   big".
-- **Demonstratives:** **udo** "this"; **naka** "that" (the most common word); **tax** "that"
-  (less common).
+- **Comparison:** the compared noun + **cu** "from", before the adjective: hausa cu kowona
+  "bigger than the house".
+- **Relative clauses:** the clause comes before the noun, linked to it with **ja**:
+  ushi mego sa ja keshi "the food I ate". Leaving out ja (ushi mego sa keshi) is informal but
+  not wrong. For some common words the form without ja became more popular than the original
+  and is now standard, usually also written without spaces: sukosatoi "yesterday" (from suko sa
+  ja toi, "past day").
+- **Demonstratives:** **udo** "this", for roughly physical things (its original meaning, "under",
+  is no longer commonly used); **jau** "this" for abstract things such as time (jau toi "today");
+  **nado** "that" (the most common word); **tax** "that" (less common).
+- **Quantity:** **chekayakka** "all, every" (literally "ten hundred"); **koi** "many, much".
+
+## Time
+
+- **jau toi** "today", **seletoi** "tomorrow", **sukosatoi** "yesterday" (literally "past
+  day"; suko "to pass (of time)"; see Relative clauses).
+- **jau dae** "now" (roughly "now happening").
+
+## Joining clauses
+
+- **ha** "and", **hoa** "or", **ado** "but".
+- **Because:** the reason clause + **cu** "from", then the main clause.
+- **If:** the particle **ucu** ends the condition clause, then the main clause follows.
 
 ## Questions
 
@@ -99,12 +127,17 @@ They are used together with ka.
 
 ## Particles and function words
 
-- **sele** "will" (before the verb), **sa** "did" (after the verb)
+- **sele** "will; can" (before the verb), **sa** "did" (after the verb), **dae** ongoing action
+  (before the verb)
+- **me**: command, after the verb
+- **ucu**: "if", ending the condition clause
+- **hoa** "or", **ado** "but"
 - **ka**: question particle, ending the sentence
 - **-ro-**: plural suffix
 - **-him**: polite verb ending
-- **ne** "in, at", **sau** "to", **cu** "from", **wau** "with": postpositions
-- **ja**: possessive, after the owner
+- **ne** "in, at", **sau** "to", **cu** "from" (also "than" and "because"), **wau** "with":
+  postpositions
+- **ja**: possessive, after the owner; also links a relative clause to its noun
 - **na**: optional topic marker
 - **noi**: "not" (after the negated word); "no"
 - **ya**: "yes"

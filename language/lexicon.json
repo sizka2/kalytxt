@@ -30,6 +30,15 @@
       "updated": 1797757724792
     },
     {
+      "id": "mxw6zpo7-1-dsjr7",
+      "kalyt": "keko",
+      "english": "to hear",
+      "pos": "verb",
+      "notes": "",
+      "created": 1797792087984,
+      "updated": 1797792087984
+    },
+    {
       "id": "mxuz4qo8-g-n419a",
       "kalyt": "ken",
       "english": "to see",
@@ -93,6 +102,24 @@
       "updated": 1797718420232
     },
     {
+      "id": "mxw3ktkj-f-mhseb",
+      "kalyt": "koi",
+      "english": "many; much",
+      "pos": "adjective",
+      "notes": "",
+      "created": 1797786354136,
+      "updated": 1797786354136
+    },
+    {
+      "id": "mxw6zpo7-d-v3sxs",
+      "kalyt": "gaamed",
+      "english": "book",
+      "pos": "noun",
+      "notes": "A Nadeul loanword.",
+      "created": 1797792087984,
+      "updated": 1797792087984
+    },
+    {
       "id": "mxuxs5dr-4-ra3v2",
       "kalyt": "ge",
       "english": "face; to face",
@@ -147,6 +174,15 @@
       "updated": 1797757161772
     },
     {
+      "id": "mxw6zpo7-a-xzk8g",
+      "kalyt": "goona",
+      "english": "old",
+      "pos": "adjective",
+      "notes": "Opposite: haena \"new\".",
+      "created": 1797792087984,
+      "updated": 1797792087984
+    },
+    {
       "id": "mxuy7k62-6-cnvm8",
       "kalyt": "tashi",
       "english": "he; she (plain; third person, no gender distinction)",
@@ -169,9 +205,9 @@
       "kalyt": "tax",
       "english": "that (not the most common word for \"that\")",
       "pos": "determiner",
-      "notes": "Not the most common word for \"that\" (that is naka). Contracted to ta in tashixa.",
+      "notes": "Not the most common word for \"that\" (that is nado). Contracted to ta in tashixa.",
       "created": 1797716534438,
-      "updated": 1797757161921
+      "updated": 1797786354136
     },
     {
       "id": "mxuy7k62-7-61adg",
@@ -217,6 +253,33 @@
       "notes": "",
       "created": 1797758899085,
       "updated": 1797758899085
+    },
+    {
+      "id": "mxw3ktkj-g-he4zo",
+      "kalyt": "dooka",
+      "english": "ground; earth",
+      "pos": "noun",
+      "notes": "",
+      "created": 1797786354136,
+      "updated": 1797786354136
+    },
+    {
+      "id": "mxw3ktkj-5-xttsy",
+      "kalyt": "dae",
+      "english": "ongoing action marker",
+      "pos": "particle",
+      "notes": "Goes before the verb, like sele: dae mego \"is eating\".",
+      "created": 1797786354136,
+      "updated": 1797786354136
+    },
+    {
+      "id": "mxw3ktkj-o-aeyak",
+      "kalyt": "peka",
+      "english": "fish",
+      "pos": "noun",
+      "notes": "",
+      "created": 1797786354136,
+      "updated": 1797786354136
     },
     {
       "id": "mxuz4qo8-2-k6gpc",
@@ -273,6 +336,15 @@
       "updated": 1797718420346
     },
     {
+      "id": "mxw6zpo7-f-07nl2",
+      "kalyt": "maxsil",
+      "english": "law",
+      "pos": "noun",
+      "notes": "A Nadeul loanword.",
+      "created": 1797792087984,
+      "updated": 1797792087984
+    },
+    {
       "id": "mxuz4qo8-d-43sj3",
       "kalyt": "maji",
       "english": "to drink",
@@ -291,6 +363,15 @@
       "updated": 1797757161772
     },
     {
+      "id": "mxw3ktkj-4-glcea",
+      "kalyt": "me",
+      "english": "command marker",
+      "pos": "particle",
+      "notes": "Goes after the verb: yoka me \"go!\".",
+      "created": 1797786354136,
+      "updated": 1797786354136
+    },
+    {
       "id": "mxuz4qo8-b-siljp",
       "kalyt": "mego",
       "english": "to eat",
@@ -298,6 +379,42 @@
       "notes": "",
       "created": 1797718420232,
       "updated": 1797718420232
+    },
+    {
+      "id": "mxw3ktkj-i-wcmrl",
+      "kalyt": "mendo",
+      "english": "mountain",
+      "pos": "noun",
+      "notes": "",
+      "created": 1797786354136,
+      "updated": 1797786354136
+    },
+    {
+      "id": "mxw3ktkj-j-ys9te",
+      "kalyt": "meeke",
+      "english": "river",
+      "pos": "noun",
+      "notes": "",
+      "created": 1797786354136,
+      "updated": 1797786354136
+    },
+    {
+      "id": "mxw3ktkj-p-zbx91",
+      "kalyt": "mikau",
+      "english": "mouth",
+      "pos": "noun",
+      "notes": "",
+      "created": 1797786354136,
+      "updated": 1797786354136
+    },
+    {
+      "id": "mxw6zpo7-4-hx3xv",
+      "kalyt": "mod",
+      "english": "to die",
+      "pos": "verb",
+      "notes": "A Nadeul loanword. Kumita had no commonly used word for death, only many euphemisms, some of which persist in Kalyt.",
+      "created": 1797792087984,
+      "updated": 1797792261067
     },
     {
       "id": "mxuz4qo8-4-04p6x",
@@ -338,11 +455,38 @@
     {
       "id": "mxvm73u4-b-22bw0",
       "kalyt": "naka",
+      "english": "there",
+      "pos": "noun",
+      "notes": "Used with ne: naka ne \"there\". (The common word for \"that\" is nado.)",
+      "created": 1797757161772,
+      "updated": 1797786354136
+    },
+    {
+      "id": "mxw6zpo7-7-bdhzz",
+      "kalyt": "natta",
+      "english": "hot",
+      "pos": "adjective",
+      "notes": "Opposite: simo \"cold\".",
+      "created": 1797792087984,
+      "updated": 1797792087984
+    },
+    {
+      "id": "mxw3ktkj-d-qgow3",
+      "kalyt": "nado",
       "english": "that",
       "pos": "determiner",
       "notes": "The most common word for \"that\" (compare tax).",
-      "created": 1797757161772,
-      "updated": 1797757161921
+      "created": 1797786354136,
+      "updated": 1797786354136
+    },
+    {
+      "id": "mxw6zpo7-e-kas4l",
+      "kalyt": "nadhi",
+      "english": "city",
+      "pos": "noun",
+      "notes": "A Nadeul loanword.",
+      "created": 1797792087984,
+      "updated": 1797792087984
     },
     {
       "id": "mxvm73u4-1-741ps",
@@ -390,6 +534,15 @@
       "updated": 1797717443745
     },
     {
+      "id": "mxw6zpo7-5-lvc6n",
+      "kalyt": "sancha",
+      "english": "to love",
+      "pos": "verb",
+      "notes": "ch is typed for tsh (also written santsha).",
+      "created": 1797792087984,
+      "updated": 1797792087984
+    },
+    {
       "id": "mxvn8cct-7-walth",
       "kalyt": "saaro",
       "english": "seven",
@@ -410,11 +563,20 @@
     {
       "id": "mxuxcj77-1-n7ig2",
       "kalyt": "sele",
-      "english": "will; future marker",
+      "english": "will; future marker; can (ability)",
       "pos": "particle",
-      "notes": "Goes before the verb (like Chinese 会).",
+      "notes": "Goes before the verb (like Chinese 会), in both uses; which one is meant is left to context.",
       "created": 1797715424563,
-      "updated": 1797717443745
+      "updated": 1797791366271
+    },
+    {
+      "id": "mxw3ktkj-8-housd",
+      "kalyt": "seletoi",
+      "english": "tomorrow",
+      "pos": "noun",
+      "notes": "Written as one word (compare sele \"will\", toi \"day\").",
+      "created": 1797786354136,
+      "updated": 1797786354136
     },
     {
       "id": "mxuz4qo8-5-92dtn",
@@ -424,6 +586,15 @@
       "notes": "Person in general; compare sixa, person as an element in a conversation.",
       "created": 1797718420232,
       "updated": 1797718420346
+    },
+    {
+      "id": "mxw6zpo7-8-89rwu",
+      "kalyt": "simo",
+      "english": "cold",
+      "pos": "adjective",
+      "notes": "Opposite: natta \"hot\".",
+      "created": 1797792087984,
+      "updated": 1797792087984
     },
     {
       "id": "mxuxs5dr-2-vgdzc",
@@ -453,6 +624,24 @@
       "updated": 1797718420232
     },
     {
+      "id": "mxw3ktkj-9-11b6c",
+      "kalyt": "suko",
+      "english": "to pass (of time)",
+      "pos": "verb",
+      "notes": "",
+      "created": 1797786354136,
+      "updated": 1797786354136
+    },
+    {
+      "id": "mxw3ktkj-a-m3jjn",
+      "kalyt": "sukosatoi",
+      "english": "yesterday",
+      "pos": "noun",
+      "notes": "Literally \"past day\": suko \"pass\" + sa + toi \"day\", without ja (suko sa ja toi). Leaving out ja is informal, but this form became the standard and is written as one word.",
+      "created": 1797786354136,
+      "updated": 1797791366271
+    },
+    {
       "id": "mxvm73u4-2-snae3",
       "kalyt": "sau",
       "english": "to; toward",
@@ -460,6 +649,15 @@
       "notes": "Goes after its noun.",
       "created": 1797757161772,
       "updated": 1797757161921
+    },
+    {
+      "id": "mxw6zpo7-c-blrez",
+      "kalyt": "sauza",
+      "english": "thank you",
+      "pos": "interjection",
+      "notes": "",
+      "created": 1797792087984,
+      "updated": 1797792087984
     },
     {
       "id": "mxvn8cct-f-fgp8z",
@@ -498,13 +696,31 @@
       "updated": 1797716872299
     },
     {
+      "id": "mxw3ktkj-n-hicw5",
+      "kalyt": "ciri",
+      "english": "bird",
+      "pos": "noun",
+      "notes": "c is typed for ts (also written tsiri).",
+      "created": 1797786354136,
+      "updated": 1797786354136
+    },
+    {
+      "id": "mxw3ktkj-l-n8zmi",
+      "kalyt": "cii",
+      "english": "stone",
+      "pos": "noun",
+      "notes": "c is typed for ts (also written tsii).",
+      "created": 1797786354136,
+      "updated": 1797786354136
+    },
+    {
       "id": "mxvm73u4-3-2biyz",
       "kalyt": "cu",
-      "english": "from",
+      "english": "from; than (comparison); because (after a reason clause)",
       "pos": "postposition",
-      "notes": "Goes after its noun. c is typed for ts (also written tsu).",
+      "notes": "Goes after its noun. Comparison: hausa cu kowona \"bigger than the house\". Reason: the reason clause + cu, then the main clause. c is typed for ts (also written tsu).",
       "created": 1797757161772,
-      "updated": 1797757161921
+      "updated": 1797786354136
     },
     {
       "id": "mxvn8cct-a-w9hty",
@@ -514,6 +730,15 @@
       "notes": "Larger numbers: multiplier + cheka + units, e.g. dora cheka \"20\", dora cheka aeni \"21\".",
       "created": 1797758899085,
       "updated": 1797758899191
+    },
+    {
+      "id": "mxw3ktkj-e-gq2ih",
+      "kalyt": "chekayakka",
+      "english": "all; every",
+      "pos": "determiner",
+      "notes": "Literally \"ten hundred\" (cheka + yakka).",
+      "created": 1797786354136,
+      "updated": 1797786354136
     },
     {
       "id": "mxvn8cct-3-yanpm",
@@ -597,6 +822,15 @@
       "updated": 1797757161772
     },
     {
+      "id": "mxw3ktkj-1-n2fhw",
+      "kalyt": "hoa",
+      "english": "or",
+      "pos": "conjunction",
+      "notes": "",
+      "created": 1797786354136,
+      "updated": 1797786354136
+    },
+    {
       "id": "mxvn8cct-6-bikxm",
       "kalyt": "hooro",
       "english": "six",
@@ -615,13 +849,22 @@
       "updated": 1797757161772
     },
     {
+      "id": "mxw6zpo7-9-w4sf3",
+      "kalyt": "haena",
+      "english": "new",
+      "pos": "adjective",
+      "notes": "Opposite: goona \"old\".",
+      "created": 1797792087984,
+      "updated": 1797792087984
+    },
+    {
       "id": "mxvm73u4-r-dkfcv",
       "kalyt": "hau",
-      "english": "to have",
+      "english": "to have; there is (existence)",
       "pos": "verb",
-      "notes": "",
+      "notes": "Existence, like Chinese 有: hausa ne selemi hau \"there is a person in the house\".",
       "created": 1797757161772,
-      "updated": 1797757161772
+      "updated": 1797786354136
     },
     {
       "id": "mxuz4qo8-6-cawse",
@@ -635,11 +878,11 @@
     {
       "id": "mxvm73u4-5-fefs8",
       "kalyt": "ja",
-      "english": "possessive marker",
+      "english": "possessive marker; relative clause linker",
       "pos": "particle",
-      "notes": "Goes after the owner: ushi ja hausa \"my house\".",
+      "notes": "Goes after the owner: ushi ja hausa \"my house\". Also links a clause to the noun it describes: ushi mego sa ja keshi \"the food I ate\".",
       "created": 1797757161772,
-      "updated": 1797757161921
+      "updated": 1797786354136
     },
     {
       "id": "mxuz4qo8-m-auaat",
@@ -660,6 +903,42 @@
       "updated": 1797718420232
     },
     {
+      "id": "mxw6zpo7-b-t3tkv",
+      "kalyt": "joa ne",
+      "english": "hello; goodbye",
+      "pos": "interjection",
+      "notes": "Used both as a greeting and as a farewell. Also the adverb \"well\" (joa \"good\" + ne).",
+      "created": 1797792087984,
+      "updated": 1797792087984
+    },
+    {
+      "id": "mxw3ktkj-6-s3izc",
+      "kalyt": "jau",
+      "english": "this (abstract things, such as time)",
+      "pos": "determiner",
+      "notes": "For abstract things such as time; for physical things, udo is used: jau toi \"today\".",
+      "created": 1797786354136,
+      "updated": 1797786354136
+    },
+    {
+      "id": "mxw3ktkj-7-jjav7",
+      "kalyt": "jau toi",
+      "english": "today",
+      "pos": "noun",
+      "notes": "Literally \"this day\".",
+      "created": 1797786354136,
+      "updated": 1797786354136
+    },
+    {
+      "id": "mxw3ktkj-b-euspd",
+      "kalyt": "jau dae",
+      "english": "now",
+      "pos": "adverb",
+      "notes": "Roughly \"now happening\" (jau + dae).",
+      "created": 1797786354136,
+      "updated": 1797786354136
+    },
+    {
       "id": "mxvn8cct-d-j2qlx",
       "kalyt": "dhi",
       "english": "ordinal marker",
@@ -667,6 +946,15 @@
       "notes": "Written before the number as its own word: dhi aeni \"first\", dhi dora \"second\".",
       "created": 1797758899085,
       "updated": 1797758899191
+    },
+    {
+      "id": "mxw3ktkj-m-p7kev",
+      "kalyt": "wako",
+      "english": "dog",
+      "pos": "noun",
+      "notes": "",
+      "created": 1797786354136,
+      "updated": 1797786354136
     },
     {
       "id": "mxvm73u4-m-uvq58",
@@ -741,6 +1029,42 @@
       "updated": 1797718420232
     },
     {
+      "id": "mxw3ktkj-q-qgn7o",
+      "kalyt": "yooshi",
+      "english": "friend",
+      "pos": "noun",
+      "notes": "Related to the -shi suffix.",
+      "created": 1797786354136,
+      "updated": 1797786354136
+    },
+    {
+      "id": "mxw6zpo7-6-yysdd",
+      "kalyt": "zoo",
+      "english": "to think",
+      "pos": "verb",
+      "notes": "",
+      "created": 1797792087984,
+      "updated": 1797792087984
+    },
+    {
+      "id": "mxw3ktkj-2-aijrk",
+      "kalyt": "ado",
+      "english": "but",
+      "pos": "conjunction",
+      "notes": "",
+      "created": 1797786354136,
+      "updated": 1797786354136
+    },
+    {
+      "id": "mxw6zpo7-2-xve8u",
+      "kalyt": "amba",
+      "english": "to walk",
+      "pos": "verb",
+      "notes": "",
+      "created": 1797792087984,
+      "updated": 1797792087984
+    },
+    {
       "id": "mxuz4qo8-9-rvnbt",
       "kalyt": "ama",
       "english": "mother",
@@ -759,6 +1083,15 @@
       "updated": 1797718420346
     },
     {
+      "id": "mxw3ktkj-h-6cpzs",
+      "kalyt": "eluha",
+      "english": "sky",
+      "pos": "noun",
+      "notes": "",
+      "created": 1797786354136,
+      "updated": 1797786354136
+    },
+    {
       "id": "mxvm73u4-s-rj6xb",
       "kalyt": "ijilu",
       "english": "to know",
@@ -768,13 +1101,31 @@
       "updated": 1797757161772
     },
     {
+      "id": "mxw6zpo7-3-1hr43",
+      "kalyt": "iyeri",
+      "english": "to live",
+      "pos": "verb",
+      "notes": "",
+      "created": 1797792087984,
+      "updated": 1797792087984
+    },
+    {
+      "id": "mxw3ktkj-c-8qnj8",
+      "kalyt": "uka",
+      "english": "here",
+      "pos": "noun",
+      "notes": "Used with ne: uka ne \"here\".",
+      "created": 1797786354136,
+      "updated": 1797786354136
+    },
+    {
       "id": "mxuxs5dr-3-5y1bg",
       "kalyt": "udo",
-      "english": "this",
+      "english": "this (physical things); under (original meaning)",
       "pos": "determiner",
-      "notes": "",
+      "notes": "Used for roughly physical things; for abstract things such as time, jau is used. Its original meaning, \"under\", is no longer commonly used.",
       "created": 1797716153151,
-      "updated": 1797716153151
+      "updated": 1797786354136
     },
     {
       "id": "mxuxs5dr-5-o8lsp",
@@ -795,6 +1146,15 @@
       "updated": 1797716153151
     },
     {
+      "id": "mxw3ktkj-k-7oruh",
+      "kalyt": "ubau",
+      "english": "sea",
+      "pos": "noun",
+      "notes": "",
+      "created": 1797786354136,
+      "updated": 1797786354136
+    },
+    {
       "id": "mxvm73u4-a-d0p2a",
       "kalyt": "umu",
       "english": "what; question element",
@@ -811,6 +1171,15 @@
       "notes": "Same word as uji (sh and j are interchangeable here). The most common plain \"I\"; dialects have others.",
       "created": 1797716872154,
       "updated": 1797716872299
+    },
+    {
+      "id": "mxw3ktkj-3-he2zh",
+      "kalyt": "ucu",
+      "english": "if; condition marker",
+      "pos": "particle",
+      "notes": "Ends the condition clause. c is typed for ts (also written utsu).",
+      "created": 1797786354136,
+      "updated": 1797786354136
     },
     {
       "id": "mxuy7k62-3-imr4n",

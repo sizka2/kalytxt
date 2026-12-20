@@ -24,6 +24,9 @@ most common form of Kalyt, which is a subset of all its forms.
   come from Kumita**.
 - Kumita uses a writing system similar to a syllabary (like Japanese), so Kalyt words that
   come from Kumita generally **end in vowels**.
+- Some common words come from Nadeul where Kumita had no usual word. Kumita had no commonly used
+  word for death, only many euphemisms (some of which persist in Kalyt), so "to die" is the
+  Nadeul loan **mod**.
 
 Source words in Kumita or Nadeul are not recorded, and Claude does not make them up.
 

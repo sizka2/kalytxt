@@ -69,3 +69,24 @@ choices stay consistent with earlier ones. For script and editor decisions, see 
   own forms or take Kumita affixes.
 - **2026-12-20**: The doer suffix is always -shi (no -ji form); its likeness to ushi, geshi, tashi
   and hoshi is a coincidence.
+- **2026-12-20**: Comparison and "because" both use cu (hausa cu kowona "bigger than the
+  house"). hoa "or", ado "but". ucu ends an "if" clause. Relative clauses are linked to their
+  noun with ja (ushi mego sa ja keshi). me after the verb marks a command; dae before the verb
+  marks ongoing action; sele before the verb also means "can". hau "have" also means "there is".
+- **2026-12-20**: udo originally meant "under" (no longer common) and now means "this" for
+  roughly physical things; jau is "this" for abstract things such as time (jau toi "today").
+  naka now means "there" (it was "that"); nado is the common "that"; uka "here". uka and naka
+  take ne.
+- **2026-12-20**: Time words: seletoi "tomorrow", suko "to pass (of time)", suko sa toi
+  "yesterday" ("past day"), jau dae "now".
+- **2026-12-20**: New words: chekayakka "all" ("ten hundred"), koi "many", dooka "ground",
+  eluha "sky", mendo "mountain", meeke "river", ubau "sea", cii "stone", wako "dog", ciri
+  "bird", peka "fish", mikau "mouth", yooshi "friend" (related to the -shi suffix).
+- **2026-12-20**: Leaving out ja before a noun is informal but valid. For some common words the
+  form without ja became the standard, usually written without spaces: "yesterday" is
+  sukosatoi (correcting suko sa toi above). sele "will" / "can" is told apart by context.
+- **2026-12-20**: New words: keko "hear", amba "walk", iyeri "live", mod "die", sancha "love",
+  zoo "think", natta/simo "hot/cold", haena/goona "new/old", sauza "thank you". joa ne is both
+  "hello" and "goodbye". Nadeul loans: gaamed "book", nadhi "city", maxsil "law".
+- **2026-12-20**: mod "die" is a Nadeul loan: Kumita had no commonly used word for death, only
+  many euphemisms, some of which persist in Kalyt.
