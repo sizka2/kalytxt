@@ -10,7 +10,8 @@ As a creole (see [world.md](world.md)), Kalyt's syntax is fairly freeform, but i
 
 - Modifiers come **before** the noun they modify.
 - Kalyt uses **postpositions**, as in Korean (the relation word comes after its noun):
-  **ne** "in, at", **sau** "to, toward", **cu** "from", **wau** "with" (together with; using).
+  **ne** "in, at", **sau** "to, toward", **cu** "from", **wau** "with" (together with; using),
+  **yan** "above", **dha** "below".
   Example: hausa ne "in the house".
 - **Place words:** **uka** "here" and **naka** "there" take ne like nouns: uka ne, naka ne.
 - **Topic:** the particle **na** follows the topic of the sentence. It is used in most
@@ -58,6 +59,8 @@ As a creole (see [world.md](world.md)), Kalyt's syntax is fairly freeform, but i
   | you | **geshi** / **geji** |
   | he, she | **tashi** / **taji** |
 
+  Their plurals take -ro-: **ushiro-** "we", **geshiro-** "you all", **tashiro-** "they".
+
   The sh and j forms are interchangeable (see [phonology.md](phonology.md)).
 
 ## Verbs
@@ -101,6 +104,14 @@ Modifiers come before the noun (see Word order).
 - **jau toi** "today", **seletoi** "tomorrow", **sukosatoi** "yesterday" (literally "past
   day"; suko "to pass (of time)"; see Relative clauses).
 - **jau dae** "now" (roughly "now happening").
+- **Units:** **toi** "day", **mone** "month" (also "moon"), **inen** "year".
+- **Times of day** use **yan** "above" for the earlier part and **dha** "below" for the later part:
+
+  | | yan (earlier) | dha (later) |
+  | --- | --- | --- |
+  | toi "day" | **toi yan** "morning" | **toi dha** "late morning" |
+  | yooka "noon" | **yooka yan** "early noon" | **yooka dha** "afternoon" |
+  | wau "night" | **wau yan** "evening" | **wau dha** "late night" |
 
 ## Joining clauses
 
@@ -142,7 +153,8 @@ comes last: mego sa noi "didn't eat". It is also the answer "no" ("yes" is **ya*
 - **ka**: question particle, ending the sentence
 - **-ro-**: plural suffix
 - **-him**: polite verb ending
-- **ne** "in, at", **sau** "to", **cu** "from" (also "than" and "because"), **wau** "with":
+- **ne** "in, at", **sau** "to", **cu** "from" (also "than" and "because"), **wau** "with",
+  **yan** "above", **dha** "below":
   postpositions
 - **ja**: possessive, after the owner; also links a relative clause to its noun
 - **na**: topic marker, used in most declarative sentences
@@ -169,6 +181,8 @@ In the lexicon, suffixes are written without the leading dash (`ro-`, `him`), be
   words, an opposite can be formed with **noi**.
 - **Nadeul loanwords** may keep their own forms, but Kumita-side affixes (such as -ro-, -ki,
   -shi) may also be applied to them.
+- **Avoiding clusters:** words with a Kumita part, such as the suffix -shi, tend to avoid
+  consonant clusters: masheb "work" + -shi → **mashebashi** "worker".
 
 ## Numbers
 

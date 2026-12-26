@@ -122,3 +122,12 @@ choices stay consistent with earlier ones. For script and editor decisions, see 
   comes after sa (mego sa noi). Eating and drinking need separate verbs.
 - **2026-12-20**: odo "and" is used in all cases except directly joining two nouns, which uses
   ha: ushi na keshi mego sa odo himee mashi sa.
+- **2026-12-21**: New words: chaushi "teacher", yomoshi "student", reiki "word, speech", amoiki
+  "game", kotan "forest", natax "false", ushiro-/geshiro-/tashiro- "we/you all/they" (plain),
+  mone also "month", iluya "spirit", dochi "body", inen "year". Nadeul loans: ivedha "language",
+  durima "king", lanvod "harbour", neeri "sea salt"; Kumita-derived kang "emperor" and shen "salt".
+- **2026-12-21**: Words with a Kumita part, such as -shi, tend to avoid consonant clusters:
+  mashebashi "worker" (masheb + -shi).
+- **2026-12-21**: Postpositions yan "above" and dha "below". With times of day they mark the
+  earlier and later part: toi yan/dha "morning/late morning", yooka "noon", yooka yan/dha
+  "early noon/afternoon", wau yan/dha "evening/late night".

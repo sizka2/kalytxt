@@ -21,6 +21,15 @@
       "updated": 1797758899085
     },
     {
+      "id": "mxxrwa64-p-3cqmc",
+      "kalyt": "kang",
+      "english": "emperor",
+      "pos": "noun",
+      "notes": "Kumita-derived. Compare durima \"king\" (Nadeul).",
+      "created": 1797887666812,
+      "updated": 1797887677152
+    },
+    {
       "id": "mxvmj69k-1-57yu1",
       "kalyt": "kalyt",
       "english": "creole",
@@ -91,6 +100,15 @@
       "notes": "",
       "created": 1797718420232,
       "updated": 1797718420232
+    },
+    {
+      "id": "mxxrwa64-6-ggaef",
+      "kalyt": "kotan",
+      "english": "forest",
+      "pos": "noun",
+      "notes": "",
+      "created": 1797887666812,
+      "updated": 1797887666812
     },
     {
       "id": "mxvm73u4-j-wfmmp",
@@ -246,6 +264,15 @@
       "updated": 1797716872299
     },
     {
+      "id": "mxxrwa64-9-5dtvd",
+      "kalyt": "geshiro-",
+      "english": "you all (plain)",
+      "pos": "pronoun",
+      "notes": "geshi + plural -ro-.",
+      "created": 1797887666812,
+      "updated": 1797887677152
+    },
+    {
       "id": "mxuy7k62-5-x7jcz",
       "kalyt": "geji",
       "english": "you (plain)",
@@ -325,6 +352,15 @@
       "notes": "Same word as taji (sh and j are interchangeable here). The most common plain third person; dialects have others.",
       "created": 1797716872154,
       "updated": 1797716872299
+    },
+    {
+      "id": "mxxrwa64-a-eqj3w",
+      "kalyt": "tashiro-",
+      "english": "they (plain)",
+      "pos": "pronoun",
+      "notes": "tashi + plural -ro-. No gender distinction.",
+      "created": 1797887666812,
+      "updated": 1797887677152
     },
     {
       "id": "mxuxs5dr-9-ie1n2",
@@ -417,6 +453,24 @@
       "updated": 1797718420232
     },
     {
+      "id": "mxxrwa64-h-tvpdd",
+      "kalyt": "toi dha",
+      "english": "late morning",
+      "pos": "noun",
+      "notes": "toi \"day\" + dha \"below\".",
+      "created": 1797887666812,
+      "updated": 1797887677152
+    },
+    {
+      "id": "mxxrwa64-g-vrusy",
+      "kalyt": "toi yan",
+      "english": "morning",
+      "pos": "noun",
+      "notes": "toi \"day\" + yan \"above\".",
+      "created": 1797887666812,
+      "updated": 1797887677152
+    },
+    {
       "id": "mxvm73u4-e-xguqk",
       "kalyt": "toiya",
       "english": "man",
@@ -433,6 +487,15 @@
       "notes": "",
       "created": 1797797012118,
       "updated": 1797797012118
+    },
+    {
+      "id": "mxxrwa64-c-nn9h7",
+      "kalyt": "dochi",
+      "english": "body",
+      "pos": "noun",
+      "notes": "Compare iluya \"spirit\" and the euphemism dau ne xacha.",
+      "created": 1797887666812,
+      "updated": 1797887677152
     },
     {
       "id": "mxvn8cct-2-44tz9",
@@ -460,6 +523,15 @@
       "notes": "",
       "created": 1797797012118,
       "updated": 1797797012118
+    },
+    {
+      "id": "mxxrwa64-o-5gyx5",
+      "kalyt": "durima",
+      "english": "king",
+      "pos": "noun",
+      "notes": "A Nadeul loanword. Compare kang \"emperor\" (Kumita-derived).",
+      "created": 1797887666812,
+      "updated": 1797887677152
     },
     {
       "id": "mxw3ktkj-5-xttsy",
@@ -606,6 +678,15 @@
       "updated": 1797797630798
     },
     {
+      "id": "mxxrwa64-5-e9c8y",
+      "kalyt": "mashebashi",
+      "english": "worker",
+      "pos": "noun",
+      "notes": "masheb \"work\" (Nadeul) + -shi, with an a added: words with a Kumita part such as -shi tend to avoid consonant clusters.",
+      "created": 1797887666812,
+      "updated": 1797887677152
+    },
+    {
       "id": "mxuz4qo8-c-64e9e",
       "kalyt": "mashi",
       "english": "to drink",
@@ -698,11 +779,11 @@
     {
       "id": "mxuz4qo8-4-04p6x",
       "kalyt": "mone",
-      "english": "moon",
+      "english": "moon; month",
       "pos": "noun",
       "notes": "",
       "created": 1797718420232,
-      "updated": 1797718420232
+      "updated": 1797887677151
     },
     {
       "id": "mxw9x971-w-nm886",
@@ -759,6 +840,15 @@
       "updated": 1797792087984
     },
     {
+      "id": "mxxrwa64-7-s37ty",
+      "kalyt": "natax",
+      "english": "false",
+      "pos": "adjective",
+      "notes": "",
+      "created": 1797887666812,
+      "updated": 1797887666812
+    },
+    {
       "id": "mxw3ktkj-d-qgow3",
       "kalyt": "nado",
       "english": "that",
@@ -784,6 +874,15 @@
       "notes": "Goes after its noun: hausa ne \"in the house\".",
       "created": 1797757161772,
       "updated": 1797757161921
+    },
+    {
+      "id": "mxxrwa64-s-95x2k",
+      "kalyt": "neeri",
+      "english": "sea salt",
+      "pos": "noun",
+      "notes": "A Nadeul loanword; specifically salt from the sea. Compare shen.",
+      "created": 1797887666812,
+      "updated": 1797887677154
     },
     {
       "id": "mxvm73u4-i-tgvs6",
@@ -1047,6 +1146,15 @@
       "updated": 1797792087984
     },
     {
+      "id": "mxxrwa64-r-fm53g",
+      "kalyt": "shen",
+      "english": "salt",
+      "pos": "noun",
+      "notes": "Kumita-derived; salt in general. Compare neeri \"sea salt\".",
+      "created": 1797887666812,
+      "updated": 1797887677153
+    },
+    {
       "id": "mxvn8cct-f-fgp8z",
       "kalyt": "shi",
       "english": "one who does (agent noun from a verb)",
@@ -1191,6 +1299,24 @@
       "updated": 1797797012118
     },
     {
+      "id": "mxxrwa64-1-o4v8e",
+      "kalyt": "chaushi",
+      "english": "teacher",
+      "pos": "noun",
+      "notes": "chau \"to teach\" + -shi.",
+      "created": 1797887666812,
+      "updated": 1797887677151
+    },
+    {
+      "id": "mxxrwa64-q-o0cu3",
+      "kalyt": "lanvod",
+      "english": "harbour",
+      "pos": "noun",
+      "notes": "A Nadeul loanword.",
+      "created": 1797887666812,
+      "updated": 1797887677153
+    },
+    {
       "id": "mxw9x971-18-4zzeu",
       "kalyt": "lastra",
       "english": "boat; ship",
@@ -1216,6 +1342,15 @@
       "notes": "Same word as arei.",
       "created": 1797718420232,
       "updated": 1797718420346
+    },
+    {
+      "id": "mxxrwa64-3-7qbr3",
+      "kalyt": "reiki",
+      "english": "word; speech",
+      "pos": "noun",
+      "notes": "rei \"to say\" + -ki.",
+      "created": 1797887666812,
+      "updated": 1797887677152
     },
     {
       "id": "mxw9x971-u-oarqi",
@@ -1524,6 +1659,15 @@
       "updated": 1797786354136
     },
     {
+      "id": "mxxrwa64-f-2olro",
+      "kalyt": "dha",
+      "english": "below",
+      "pos": "postposition",
+      "notes": "Goes after its noun. After a time of day, the later part of it: toi dha \"late morning\", yooka dha \"afternoon\", wau dha \"late night\". Opposite: yan.",
+      "created": 1797887666812,
+      "updated": 1797887677152
+    },
+    {
       "id": "mxvn8cct-d-j2qlx",
       "kalyt": "dhi",
       "english": "ordinal marker",
@@ -1578,6 +1722,24 @@
       "updated": 1797757161921
     },
     {
+      "id": "mxxrwa64-m-wemo9",
+      "kalyt": "wau dha",
+      "english": "late night",
+      "pos": "noun",
+      "notes": "wau \"night\" + dha \"below\".",
+      "created": 1797887666812,
+      "updated": 1797887677152
+    },
+    {
+      "id": "mxxrwa64-l-twd1k",
+      "kalyt": "wau yan",
+      "english": "evening",
+      "pos": "noun",
+      "notes": "wau \"night\" + yan \"above\".",
+      "created": 1797887666812,
+      "updated": 1797887677152
+    },
+    {
       "id": "mxvm73u4-9-r87a2",
       "kalyt": "ya",
       "english": "yes",
@@ -1594,6 +1756,15 @@
       "notes": "chira yakka kafa = 305 (multiplier before yakka, as with cheka).",
       "created": 1797758899085,
       "updated": 1797758899191
+    },
+    {
+      "id": "mxxrwa64-e-fbbk0",
+      "kalyt": "yan",
+      "english": "above",
+      "pos": "postposition",
+      "notes": "Goes after its noun. After a time of day, the earlier part of it: toi yan \"morning\", yooka yan \"early noon\", wau yan \"evening\". Opposite: dha.",
+      "created": 1797887666812,
+      "updated": 1797887677152
     },
     {
       "id": "mxw9x971-22-5mnn7",
@@ -1659,6 +1830,15 @@
       "updated": 1797797012118
     },
     {
+      "id": "mxxrwa64-2-215fx",
+      "kalyt": "yomoshi",
+      "english": "student",
+      "pos": "noun",
+      "notes": "yomo \"to learn\" + -shi.",
+      "created": 1797887666812,
+      "updated": 1797887677151
+    },
+    {
       "id": "mxw9x971-1w-tdotj",
       "kalyt": "yoxa",
       "english": "tall; high",
@@ -1675,6 +1855,33 @@
       "notes": "Compare yooshi \"friend\", hoitae yoo \"sibling\".",
       "created": 1797797012118,
       "updated": 1797797012118
+    },
+    {
+      "id": "mxxrwa64-i-nl1be",
+      "kalyt": "yooka",
+      "english": "noon",
+      "pos": "noun",
+      "notes": "",
+      "created": 1797887666812,
+      "updated": 1797887666812
+    },
+    {
+      "id": "mxxrwa64-k-mqzgm",
+      "kalyt": "yooka dha",
+      "english": "afternoon",
+      "pos": "noun",
+      "notes": "yooka \"noon\" + dha \"below\".",
+      "created": 1797887666812,
+      "updated": 1797887677152
+    },
+    {
+      "id": "mxxrwa64-j-r45zn",
+      "kalyt": "yooka yan",
+      "english": "early noon",
+      "pos": "noun",
+      "notes": "yooka \"noon\" + yan \"above\".",
+      "created": 1797887666812,
+      "updated": 1797887677152
     },
     {
       "id": "mxw3ktkj-q-qgn7o",
@@ -1767,6 +1974,15 @@
       "updated": 1797797012118
     },
     {
+      "id": "mxxrwa64-4-pj30x",
+      "kalyt": "amoiki",
+      "english": "game",
+      "pos": "noun",
+      "notes": "amoi \"to play\" + -ki.",
+      "created": 1797887666812,
+      "updated": 1797887677152
+    },
+    {
       "id": "mxw9x971-19-n3afc",
       "kalyt": "ardha",
       "english": "money",
@@ -1801,6 +2017,33 @@
       "notes": "",
       "created": 1797786354136,
       "updated": 1797786354136
+    },
+    {
+      "id": "mxxrwa64-n-b5v1r",
+      "kalyt": "ivedha",
+      "english": "language",
+      "pos": "noun",
+      "notes": "A Nadeul loanword.",
+      "created": 1797887666812,
+      "updated": 1797887677152
+    },
+    {
+      "id": "mxxrwa64-d-wdny9",
+      "kalyt": "inen",
+      "english": "year",
+      "pos": "noun",
+      "notes": "",
+      "created": 1797887666812,
+      "updated": 1797887666812
+    },
+    {
+      "id": "mxxrwa64-b-nngyp",
+      "kalyt": "iluya",
+      "english": "spirit",
+      "pos": "noun",
+      "notes": "Compare dochi \"body\" and the euphemism dau ne xacha.",
+      "created": 1797887666812,
+      "updated": 1797887677152
     },
     {
       "id": "mxvm73u4-s-rj6xb",
@@ -1909,6 +2152,15 @@
       "notes": "Same word as uji (sh and j are interchangeable here). The most common plain \"I\"; dialects have others.",
       "created": 1797716872154,
       "updated": 1797716872299
+    },
+    {
+      "id": "mxxrwa64-8-q8dxi",
+      "kalyt": "ushiro-",
+      "english": "we (plain)",
+      "pos": "pronoun",
+      "notes": "ushi + plural -ro-.",
+      "created": 1797887666812,
+      "updated": 1797887677152
     },
     {
       "id": "mxw9x971-1p-cmex0",

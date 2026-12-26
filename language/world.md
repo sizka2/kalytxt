@@ -35,7 +35,9 @@ most common form of Kalyt, which is a subset of all its forms.
   "write" and ayoo / chetal "read" (Kumita first).
 - Kumita's people were a **landlocked civilisation** with no seafaring ships of their own.
   Kalyt has a Kumita-derived word for such ships (bausoo), a Nadeul-derived word for boat or
-  ship (lastra), and kenowa "canoe".
+  ship (lastra), and kenowa "canoe". Other sea words are Nadeul loans too: lanvod "harbour",
+  and neeri "sea salt" (beside the Kumita-derived shen, "salt" in general).
+- Rulers: kang "emperor" is Kumita-derived; durima "king" is a Nadeul loan.
 
 Source words in Kumita or Nadeul are not recorded, and Claude does not make them up.
 
